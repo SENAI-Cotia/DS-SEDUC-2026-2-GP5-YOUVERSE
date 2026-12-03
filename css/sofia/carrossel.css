@@ -65,7 +65,7 @@ main {
     height: auto;
 }
 
-#descubrir{
+#descobrir{
     width: 95%;
     max-width: 850px;
     margin-top: 0;
@@ -87,10 +87,18 @@ main {
 
 }
 
-#descubrir:hover{
+#descobrir:hover{
     background-color: #BDA3E8;
     transform: scale(1.03);
 }
+
+#voltar, #avancar {
+    display: block;
+    border: none;
+    border-radius: 1000px;
+    width: 50px;
+}
+
 
 footer{
     background-color: #BDA3E8;
@@ -102,3 +110,4 @@ footer{
     margin: 0;
 
 }
+
