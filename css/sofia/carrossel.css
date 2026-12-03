@@ -92,6 +92,14 @@ main {
     transform: scale(1.03);
 }
 
+#voltar, #avancar {
+    display: block;
+}
+
+.carrossel:has(.slide:first-child){
+
+}
+
 footer{
     background-color: #BDA3E8;
     width: 100%;
