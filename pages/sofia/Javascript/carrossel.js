@@ -20,23 +20,35 @@ function atualizarBotoes() {
     //indice === 0 ? 'none' : 'block';
     //se o indice for 0, retorna 'none' caso contrário retorna 'block'
 
-    avancar.style.display = indice === slides.length -1 ? 'none' : 'block'
+    avancar.style.display = indice === 0 || indice === slides.length -1 ? 'none' : 'block'
+    //slides.length - 1
+    //subtraimos 1 para que retorne 4, já que são 5 slides e começa no 0
+    //assim, quando che
 }
 
 function atualizarCarrossel(){
     personalidades.style.transform = `translateX(-${indice * 100}%)`
+    // transform é uma propriedade css que permite aplicar transformações em elementos, como rotação, escala e translação
+    // translateX() é uma função que move o elemento ao longo do eixo X (horizontal)
+    // -${indice * 100}% significa que o elemento será movido para a esquerda em 100% da largura do elemento para cada incremento de indice
+    // assim, quando indice for 1, o elemento será movido para a esquerda em 100%, mostrando o segundo slide, e assim por diante
 
     atualizarBotoes()
 }
 
 avancar.addEventListener('click', function(){
-    if (iindice < slides.length - 1) {
+    // é um método que permite detectar quando determinado evento acontece com um elemento
+    // elemento.addEventListener('evento', função)
+    // 'quando acontecer um clique no botão avançar, execute essa função'
+
+    if (indice < slides.length - 1) {
         indice++
         atualizarCarrossel()
     }
 })
 
 voltar.addEventListener('click', function(){
+    // mesma lógica que o de avançar
     if (indice > 0) {
         indice--
         atualizarCarrossel()
@@ -44,6 +56,7 @@ voltar.addEventListener('click', function(){
 })
 
 descobrir.addEventListener('click', function(){
+    // mesma lógica que o de avançar
     indice = 1
     atualizarCarrossel()
 })
