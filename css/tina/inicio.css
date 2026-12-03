@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #faf7ff;
+    color: #40345a;
+}
+
+header {
+    background-color: #e8dcf8;
+    padding: 15px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #40345a;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #d9c5ef;
+    border-radius: 8px;
+}
+
+.principal {
+    width: 85%;
+    margin: auto;
+    padding: 25px;
+}
+
+.boasvindas {
+    background-color: #e8dcf8;
+    padding: 35px;
+    margin-top: 15px;
+    border-radius: 12px;
+}
+
+.boasvindas h1 {
+    color: #604982;
+    font-size: 25px;
+}
+
+.boasvindas p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.boasvindas a {
+    color: #604982;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sobre {
+    padding: 20px 5px;
+    margin-top: 20px;
+}
+
+.sobre h2 {
+    color: #604982;
+}
+
+.sobre p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.titulo {
+    color: #604982;
+    margin-top: 25px;
+}
+
+.cards {
+    text-align: center;
+}
+
+.card {
+    background-color: #d9c5ef;
+    width: 25%;
+    height: 120px;
+    padding: 18px;
+    margin: 8px;
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #604982;
+    font-size: 17px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mensagem {
+    background-color: #e8dcf8;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.mensagem h2 {
+    color: #604982;
+    font-size: 20px;
+}
+
+.mensagem p {
+    font-size: 14px;
+}
+
+footer {
+    background-color: #e8dcf8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 13px;
+}
