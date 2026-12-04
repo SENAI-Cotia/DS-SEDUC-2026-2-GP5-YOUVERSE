@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3edff;
+    color: #4b326d;
+}
+header {
+    background-color: #e6d8ff;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    font-size: 32px;
+    color: #8052c7;
+    letter-spacing: 3px;
+}
+header p {
+    margin-top: 8px;
+    color: #775a9e;
+}
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.perfil {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #d8c6f0;
+    text-align: center;
+}
+.foto {
+    background-color: #e9dcff;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.perfil h2 {
+    color: #8052c7;
+    margin-top: 15px;
+}
+.usuario {
+    color: #a58ac7;
+    margin-top: 5px;
+}
+.informacoes {
+    text-align: left;
+    margin-top: 30px;
+}
+h3 {
+    color: #8052c7;
+    margin-bottom: 18px;
+}
+.campo {
+    background-color: #f8f4ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+.campo strong {
+    color: #8052c7;
+    font-size: 14px;
+}
+.campo p {
+    color: #806b99;
+    margin-top: 6px;
+    font-size: 14px;
+}
+.personalidade {
+    text-align: left;
+    margin-top: 30px;
+}
+.personalidade-card {
+    background-color: #eee4ff;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: center;
+}
+.personalidade-card span {
+    font-size: 30px;
+}
+.personalidade-card h4 {
+    color: #8052c7;
+    margin: 10px;
+}
+.personalidade-card p {
+    color: #806b99;
+    font-size: 14px;
+}
+.preferencias {
+    text-align: left;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.preferencias p {
+    background-color: #f8f4ff;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color: #806b99;
+}
+a.botao-editar{
+    width: 100%;
+    padding: 15px;
+    text-decoration: none;
+    background-color: #a77be8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+a.botao-editar:hover{
+    background-color: #8d5ed1;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8b78a8;
+    font-size: 13px;
+}
