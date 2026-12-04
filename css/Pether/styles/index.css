@@ -8,11 +8,11 @@
 }
 
 :root {
-    --cor-fundo2: #e3aaf7;
+    --cor-destaque: #2a2271;
     --cor-principal: #68447e;
     --cor-fundo: #f8f6fa;
     --cor-detalhe: #eee5f6;
-    --cor-texto: #665c6d;
+    --cor-texto: #645d67;
 }
 
 body {
@@ -29,21 +29,22 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background-color: rgba(194, 155, 228, 0.344);
+    background-color: var(--cor-principal);
 }
 
 .cabecalho h2 {
-    color: var(--cor-principal);
+    color: white;
 }
 
 .cabecalho nav {
     display: flex;
     gap: 30px;
+
 }
 
 .cabecalho nav a {
     text-decoration: none;
-    color: var(--cor-principal);
+    color: white
 }
 
 /* APRESENTAÇÃO */
@@ -67,7 +68,7 @@ body {
 }
 
 .texto-apresentacao h1 {
-    color: var(--cor-principal);
+    color:var(--cor-destaque);
     font-size: 48px;
     line-height: 1.2;
     margin: 20px 0;
@@ -113,9 +114,8 @@ body {
     background-color: #f0ebf4;
 }
 
-.universos h2,
 .sobre h2 {
-    color: var(--cor-principal);
+    color:var(--cor-destaque);
     font-size: 30px;
     margin: 15px 0;
 }
@@ -159,22 +159,22 @@ body {
 /* CORES DOS CARDS */
 
 .card.artes {
-    background-color: #eee5f6;
+    background-color: #dec6f2;
     color: #68447e;
 }
 
 .card.ciencia {
-    background-color: #e1edf7;
+    background-color: #9cbee56d;
     color: #315b83;
 }
 
 .card.sociedade {
-    background-color: #f5e6dc;
-    color: #89583f;
+    background-color: #dbd39599;
+    color: #8d553a;
 }
 
 .card.natureza {
-    background-color: #edf1e8;
+    background-color: #cfe7b383;
     color: #36543b;
 }
 

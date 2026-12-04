@@ -1,0 +1,310 @@
+
+/* =========================================
+   UNIVERSO 03 - SOCIEDADE E PESSOAS
+   YOUVERSE
+========================================= */
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-principal: #C58C72;
+    --cor-secundaria: #E9C6AD;
+    --cor-fundo: #FAF4EE;
+    --cor-destaque: #93604B;
+    --cor-texto: #493B35;
+    --branco: #FFFFFF;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.sociedade {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+main {
+    width: 100%;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.cabecalho {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor-fundo);
+}
+
+.cabecalho h2 {
+    color: var(--cor-destaque);
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.cabecalho nav {
+    display: flex;
+    gap: 30px;
+}
+
+.cabecalho nav a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.cabecalho nav a:hover {
+    color: var(--cor-principal);
+}
+
+/* =========================================
+   APRESENTAÇÃO
+========================================= */
+
+.apresentacao {
+    padding: 70px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #F3E1D3,
+        #E9C6AD
+    );
+}
+
+.texto-apresentacao {
+    flex: 1;
+}
+
+.subtitulo {
+    display: block;
+    color: var(--cor-destaque);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.texto-apresentacao h1 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+    color: var(--cor-destaque);
+    margin-bottom: 20px;
+}
+
+.texto-apresentacao p {
+    font-size: 17px;
+    max-width: 550px;
+}
+
+.imagem-apresentacao {
+    flex: 1;
+    max-width: 500px;
+    height: 330px;
+}
+
+.imagem-apresentacao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* =========================================
+   ÁREAS DE EXPLORAÇÃO
+========================================= */
+
+.explorar {
+    padding: 75px 7%;
+}
+
+.explorar h2 {
+    font-family: Georgia, serif;
+    color: var(--cor-destaque);
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.areas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.area {
+    background-color: var(--branco);
+    border: 1px solid #E8D1C1;
+    border-radius: 20px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.area:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #C58C7244;
+}
+
+/* IMAGENS DOS CARDS */
+
+.area-imagem {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 18px;
+}
+
+.area-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.area h3 {
+    font-family: Georgia, serif;
+    color: var(--cor-destaque);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.area p {
+    font-size: 15px;
+    color: var(--cor-texto);
+}
+
+/* =========================================
+   PROFISSÕES
+========================================= */
+
+.profissoes {
+    margin: 20px 7% 60px;
+    padding: 40px;
+    background-color: #F0E1D5;
+    border-radius: 20px;
+    border-left: 6px solid var(--cor-principal);
+}
+
+.profissoes h2 {
+    font-family: Georgia, serif;
+    color: var(--cor-destaque);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.profissoes p {
+    font-size: 16px;
+}
+
+/* =========================================
+   CURIOSIDADE
+========================================= */
+
+.curiosidade {
+    margin: 0 7% 70px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    background-color: #F3E1D3;
+    border-radius: 20px;
+}
+
+.texto-curiosidade {
+    max-width: 750px;
+}
+
+.texto-curiosidade h2 {
+    font-family: Georgia, serif;
+    color: var(--cor-destaque);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.texto-curiosidade p {
+    font-size: 16px;
+}
+
+.icone-curiosidade {
+    color: var(--cor-principal);
+    font-size: 75px;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    padding: 30px;
+    background-color: var(--cor-destaque);
+    color: var(--branco);
+    text-align: center;
+    font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        padding: 45px 7%;
+    }
+
+    .texto-apresentacao h1 {
+        font-size: 38px;
+    }
+
+    .imagem-apresentacao {
+        width: 100%;
+        height: 250px;
+    }
+
+    .areas {
+        grid-template-columns: 1fr;
+    }
+
+    .explorar h2 {
+        font-size: 29px;
+    }
+
+    .profissoes {
+        padding: 25px;
+    }
+
+    .curiosidade {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,335 @@
+
+/* ========================================
+   YOUVERSE — UNIVERSO 02
+   CIÊNCIA E TECNOLOGIA
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-principal: #48B8D0;
+    --azul-claro: #DDF3F7;
+    --azul-fundo: #F3FBFC;
+    --azul-escuro: #167D9B;
+    --texto: #183D4A;
+    --branco: #FFFFFF;
+}
+
+body.ciencia {
+    background-color: var(--azul-fundo);
+    color: var(--texto);
+    font-family: 'Arial', sans-serif;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--azul-fundo);
+    border-bottom: 1px solid #C5E8EF;
+}
+
+.cabecalho h2 {
+    font-size: 25px;
+    color: #105B73;
+    letter-spacing: 1px;
+}
+
+.cabecalho nav {
+    display: flex;
+    gap: 35px;
+}
+
+.cabecalho nav a {
+    color: var(--texto);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cabecalho nav a:hover {
+    color: var(--azul-escuro);
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    min-height: 440px;
+    padding: 65px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #DDF7FA,
+        #A5E5EF
+    );
+}
+
+.texto-apresentacao {
+    width: 50%;
+}
+
+.subtitulo {
+    color: var(--azul-escuro);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.texto-apresentacao h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.1;
+    color: #105B73;
+    margin: 25px 0;
+}
+
+.texto-apresentacao p {
+    max-width: 450px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* IMAGEM */
+
+.imagem-apresentacao {
+    width: 45%;
+    height: 300px;
+}
+
+.imagem-apresentacao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* EXPLORAÇÃO */
+
+.explorar {
+    padding: 65px 8%;
+}
+
+.explorar h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 18px 0 35px;
+    color: #105B73;
+}
+
+.areas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.area {
+    background-color: #DDF3F7;
+    border: 1px solid #B9E6ED;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.area:hover {
+    transform: translateY(-8px);
+    background-color: #C5EAF1;
+    box-shadow: 0 10px 25px #48B8D044;
+}
+
+.icone {
+    display: block;
+    font-size: 38px;
+    color: #269DBB;
+    margin-bottom: 15px;
+}
+
+.area h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #105B73;
+    margin-bottom: 10px;
+}
+
+.area p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #416B78;
+}
+
+/* PROFISSÕES */
+
+.profissoes {
+    margin: 0 8% 55px;
+    padding: 35px;
+    background-color: #DDF3F7;
+    border-radius: 20px;
+    border-left: 5px solid #48B8D0;
+}
+
+.profissoes h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #105B73;
+    margin: 15px 0;
+}
+
+.profissoes p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #416B78;
+}
+
+/* CURIOSIDADE */
+
+.curiosidade {
+    margin: 0 8% 65px;
+    padding: 35px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        120deg,
+        #DDF7FA,
+        #C5EAF1
+    );
+
+    border-radius: 20px;
+}
+
+.texto-curiosidade {
+    max-width: 650px;
+}
+
+.curiosidade h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #105B73;
+    margin: 15px 0;
+}
+
+.curiosidade p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.icone-curiosidade {
+    font-size: 65px;
+    color: #269DBB;
+    padding: 15px;
+}
+
+/* RODAPÉ */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #105B73;
+    color: white;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+    .apresentacao {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .texto-apresentacao,
+    .imagem-apresentacao {
+        width: 100%;
+    }
+
+    .areas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+    }
+
+    .cabecalho nav a {
+        font-size: 11px;
+    }
+
+    .apresentacao {
+        padding: 45px 7%;
+    }
+
+    .texto-apresentacao h1 {
+        font-size: 40px;
+    }
+
+    .explorar {
+        padding: 45px 7%;
+    }
+
+    .explorar h2 {
+        font-size: 28px;
+    }
+
+    .areas {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .area {
+        padding: 22px 12px;
+    }
+
+    .profissoes,
+    .curiosidade {
+        margin-left: 7%;
+        margin-right: 7%;
+    }
+
+    .curiosidade {
+        padding: 25px;
+    }
+
+    .icone-curiosidade {
+        display: none;
+    }
+
+    .card-universo-imagem {
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.card-universo-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+}
