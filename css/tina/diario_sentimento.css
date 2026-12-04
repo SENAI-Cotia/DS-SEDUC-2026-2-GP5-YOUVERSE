@@ -10,6 +10,17 @@ body {
     color: #30243d;
 }
 
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
 
 /* CABEÇALHO IGUAL À PÁGINA INÍCIO */
 

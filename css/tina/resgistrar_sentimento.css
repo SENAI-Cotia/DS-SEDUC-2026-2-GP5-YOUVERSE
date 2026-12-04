@@ -10,6 +10,17 @@ body {
     color: #17133D;
 }
 
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
 header {
     background-color: #6546B5;
     padding: 25px;
