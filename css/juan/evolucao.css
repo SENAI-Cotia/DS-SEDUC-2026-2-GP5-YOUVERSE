@@ -10,6 +10,16 @@ body {
     color: #17133D;
 }
 
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
 
 header {
     background-color: #FFFFFF;
@@ -20,12 +30,7 @@ header {
     border-bottom: 1px solid #D1C5F5;
 }
 
-header h1 {
-    color: #35216F;
-    font-size: 28px;
-    margin: 0;
-    white-space: nowrap;
-}
+
 
 nav {
     display: flex;
