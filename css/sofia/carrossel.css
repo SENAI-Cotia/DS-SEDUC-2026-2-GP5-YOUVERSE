@@ -168,6 +168,15 @@ main {
     font-weight: bold;
     cursor: pointer;
     z-index: 10; /*mantém os botões acima dos outros elementos.*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#voltar img, #avancar img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
 }
 
 #voltar {
