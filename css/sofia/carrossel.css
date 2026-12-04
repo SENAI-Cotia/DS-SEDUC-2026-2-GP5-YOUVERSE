@@ -28,7 +28,7 @@ main {
     display: flex;
     flex-direction: row;
     transition: transform 0.5s ease;
-    align-items:end;
+    align-items:stretch;
 }
 
 .slide {
@@ -109,8 +109,23 @@ main {
     max-width: 850px;
     height: auto;
 }
+.slide:last-child a {
+    display: block;
+    width: 95%;
+    max-width: 850px;
+    margin: 20px auto;
+    text-decoration: none;
+}
 
-#descobrir{
+
+#fim {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+#descobrir, #fim{
     width: 95%;
     max-width: 850px;
     margin-top: 0;
@@ -134,7 +149,7 @@ main {
 
 }
 
-#descobrir:hover{
+#descobrir, #fim:hover{
     background-color: #BDA3E8;
     transform: scale(1.03);
 }
@@ -153,6 +168,15 @@ main {
     font-weight: bold;
     cursor: pointer;
     z-index: 10; /*mantém os botões acima dos outros elementos.*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#voltar img, #avancar img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
 }
 
 #voltar {
