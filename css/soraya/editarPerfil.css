@@ -110,6 +110,18 @@ button {
     font-weight: bold;
     cursor: pointer;
 }
+.voltar {
+    display: inline-block;
+    color: #8064a2;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.voltar:hover {
+    color: #a47bd1;
+}
 button:hover {
     background-color: #8d5ed1;
 }
