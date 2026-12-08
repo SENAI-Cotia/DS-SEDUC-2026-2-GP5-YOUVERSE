@@ -110,6 +110,19 @@ h3 {
     margin-top: 30px;
     margin-bottom: 30px;
 }
+.preferencias a {
+    display: block;
+    background-color: #f8f4ff;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color: #806b99;
+    text-decoration: none;
+}
+.preferencias a:hover {
+    background-color: #e9dcff;
+    color: #8052c7;
+}
 .preferencias p {
     background-color: #f8f4ff;
     padding: 13px;
@@ -131,6 +144,12 @@ a.botao-editar{
 }
 a.botao-editar:hover{
     background-color: #8d5ed1;
+}
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
 }
 footer {
     text-align: center;

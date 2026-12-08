@@ -98,6 +98,12 @@ form textarea:focus {
 form textarea {
     resize: none;
 }
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
 button {
     width: 100%;
     padding: 15px;
@@ -109,6 +115,18 @@ button {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+}
+.voltar {
+    display: inline-block;
+    color: #8064a2;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.voltar:hover {
+    color: #a47bd1;
 }
 button:hover {
     background-color: #8d5ed1;
