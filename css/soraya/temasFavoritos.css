@@ -68,6 +68,12 @@ main {
     color: #806b99;
     font-size: 13px;
 }
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
 button {
     background-color: #a77be8;
     color: white;

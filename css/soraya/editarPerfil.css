@@ -92,6 +92,12 @@ form textarea:focus {
 form textarea {
     resize: none;
 }
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
 button {
     width: 100%;
     padding: 15px;
