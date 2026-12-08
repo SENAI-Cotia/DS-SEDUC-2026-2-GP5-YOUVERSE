@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -7,7 +8,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #FFFFFF;
-    color: #30243d;
+    color: #17133D;
 }
 
 header {
@@ -39,7 +40,7 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #51418A;
+    color: #17133D;
 
     padding: 12px;
     border-radius: 12px;
@@ -50,7 +51,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #E8D9FC;
+    background-color: #DCD2FA;
     transform: translateY(-2px);
 }
 
@@ -64,7 +65,7 @@ main {
 }
 
 .titulo p {
-    color: #695a78;
+    color: #77738B;
     font-size: 14px;
     margin-bottom: 8px;
 }
@@ -83,7 +84,7 @@ main {
     background-color: #DCD2FA;
     padding: 25px;
     border-radius: 15px;
-    box-shadow: 0 3px 12px rgba(70, 40, 100, 0.08);
+    box-shadow: 0 3px 12px rgba(53, 33, 111, 0.08);
 }
 
 .usuario {
@@ -93,8 +94,8 @@ main {
 }
 
 .foto {
-    background-color: #8051b5;
-    color: white;
+    background-color: #6546B5;
+    color: #FFFFFF;
     width: 65px;
     height: 65px;
     border-radius: 50%;
@@ -111,12 +112,12 @@ main {
 
 .usuario p {
     font-size: 13px;
-    color: #695a78;
+    color: #77738B;
     margin-bottom: 15px;
 }
 
 .frase {
-    background-color: #ddc5f5;
+    background-color: #F3F0FC;
     padding: 15px;
     border-radius: 10px;
     font-size: 13px;
@@ -129,7 +130,7 @@ main {
 }
 
 .numero {
-    background-color: #e8dafa;
+    background-color: #F3F0FC;
     padding: 20px 12px;
     border-radius: 12px;
     text-align: center;
@@ -137,7 +138,7 @@ main {
 }
 
 .numero h2 {
-    color: #8051b5;
+    color: #6546B5;
     font-size: 25px;
     margin-bottom: 10px;
 }
@@ -149,7 +150,7 @@ main {
 
 .numero h3 {
     font-size: 24px;
-    color: #68449a;
+    color: #35216F;
 }
 
 .area-reflexao {
@@ -166,22 +167,22 @@ main {
 
 .escrever h2 {
     margin-bottom: 12px;
-    color: #392b4b;
+    color: #35216F;
 }
 
 .escrever p {
     font-size: 14px;
     margin-bottom: 18px;
-    color: #695a78;
+    color: #77738B;
 }
 
 textarea {
     width: 100%;
     height: 190px;
     padding: 18px;
-    border: 1px solid #d1b7eb;
+    border: 1px solid #D1C5F5;
     border-radius: 10px;
-    background-color: #fdfbff;
+    background-color: #FFFFFF;
     font-family: Arial, sans-serif;
     font-size: 14px;
     resize: none;
@@ -189,7 +190,7 @@ textarea {
 }
 
 textarea:focus {
-    border: 1px solid #8051b5;
+    border: 1px solid #6546B5;
 }
 
 .rodape-texto {
@@ -201,12 +202,12 @@ textarea:focus {
 
 .rodape-texto span {
     font-size: 13px;
-    color: #695a78;
+    color: #77738B;
 }
 
 button {
-    background-color: #8051b5;
-    color: white;
+    background-color: #6546B5;
+    color: #FFFFFF;
     border: none;
     padding: 12px 18px;
     border-radius: 8px;
@@ -215,7 +216,7 @@ button {
 }
 
 button:hover {
-    background-color: #68449a;
+    background-color: #35216F;
 }
 
 /* HISTÓRICO DE REFLEXÕES */
@@ -229,11 +230,11 @@ button:hover {
 
 .historico h3 {
     margin-bottom: 20px;
-    color: #392b4b;
+    color: #35216F;
 }
 
 .registro {
-    background-color: #fdfbff;
+    background-color: #FFFFFF;
     padding: 14px;
     border-radius: 10px;
     margin-bottom: 12px;
@@ -242,7 +243,7 @@ button:hover {
 
 .registro p {
     font-size: 12px;
-    color: #8051b5;
+    color: #6546B5;
     margin-bottom: 7px;
 }
 
@@ -255,7 +256,7 @@ button:hover {
     right: 12px;
     top: 22px;
     text-decoration: none;
-    color: #8051b5;
+    color: #6546B5;
 }
 
 footer {
@@ -263,12 +264,12 @@ footer {
 
     margin-top: auto;
 
-    border-top: 2px solid #D1B8F0;
+    border-top: 2px solid #D1C5F5;
 
     text-align: center;
 
     padding: 20px;
 
-    color: #625873;
+    color: #77738B;
     font-size: 13px;
 }
