@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +11,18 @@ body {
     color: #17133D;
 }
 
+/* HEADER */
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
 
 header {
     background-color: #FFFFFF;
@@ -20,17 +33,11 @@ header {
     border-bottom: 1px solid #D1C5F5;
 }
 
-header h1 {
-    color: #35216F;
-    font-size: 28px;
-    margin: 0;
-    white-space: nowrap;
-}
-
 nav {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -38,8 +45,241 @@ nav a {
     text-decoration: none;
     white-space: nowrap;
     transition: color 0.3s ease;
+    font-size: 14px;
 }
 
 nav a:hover {
     color: #6546B5;
+}
+
+/* INICIO */
+
+.inicio {
+    margin-left: 5%;
+    padding: 90px 10px;
+}
+
+.etiqueta {
+    background-color: #DCD2FA;
+    color: #6546B5;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.inicio h2 {
+    color: #17133D;
+    font-size: 38px;
+    margin: 30px 0 15px;
+}
+
+.inicio p {
+    color: #77738B;
+    font-size: 17px;
+    margin-bottom: 30px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #6546B5;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #35216F;
+    transform: translateY(-3px);
+}
+
+/* DESCOBRIR */
+
+.descobrir {
+    background-color: #F3F0FC;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.descobrir h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.subtitulo {
+    color: #77738B;
+    margin: 15px 0 35px;
+    line-height: 1.6;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #D1C5F5;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 30%;
+    min-width: 230px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #D1C5F5;
+}
+
+.card span {
+    color: #6546B5;
+    font-size: 35px;
+}
+
+.card h3 {
+    color: #35216F;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #77738B;
+    line-height: 1.6;
+}
+
+/* DICAS */
+
+.dicas {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.dicas h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.dicas .card {
+    background-color: #F3F0FC;
+}
+
+/* REFLEXÃO */
+
+.reflexao {
+    text-align: center;
+    padding: 70px 8%;
+    background-color: #F3F0FC;
+}
+
+.reflexao h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.reflexao > p {
+    color: #77738B;
+    margin: 20px auto 35px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.mensagem {
+    background-color: #FFFFFF;
+    border: 1px solid #D1C5F5;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.mensagem span {
+    color: #6546B5;
+    font-size: 25px;
+}
+
+.mensagem h3 {
+    color: #35216F;
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+.mensagem p {
+    color: #77738B;
+    line-height: 1.7;
+}
+
+
+footer {
+    background-color: #FFFFFF;
+    border-top: 1px solid #D1C5F5;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    color: #6546B5;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #77738B;
+}
+
+footer span {
+    display: block;
+    color: #6546B5;
+    margin-top: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        margin-left: 0;
+        padding: 70px 8%;
+    }
+
+    .inicio h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .inicio h2 {
+        font-size: 27px;
+    }
+
+    .mensagem {
+        padding: 25px;
+    }
+
 }
