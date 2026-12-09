@@ -159,6 +159,7 @@ h3 {
 .preferencias a:hover {
     background-color: #DCD2FA;
     color: #6546B5;
+    transition: 0.2s;
 }
 
 .preferencias p {
@@ -185,6 +186,7 @@ a.botao-editar {
 
 a.botao-editar:hover {
     background-color: #35216F;
+    transition: 0.2s;
 }
 
 footer {

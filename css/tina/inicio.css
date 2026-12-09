@@ -6,12 +6,11 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8f5fc;
-    color: #30243d;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FAF8FC;
+    color: #302747;
 }
 
-/* CABEÇALHO PADRÃO YOUVERSE */
 
 header {
     background-color: #FFFFFF;
@@ -48,16 +47,16 @@ nav a {
     border-radius: 12px;
 
     font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
 
     transition: 0.2s;
 }
 
 nav a:hover {
-    background-color: #E8D9FC;
+    background-color: #E8DFF1;
     transform: translateY(-2px);
 }
 
-/* CONTEÚDO */
 
 main {
     width: 85%;
@@ -69,16 +68,20 @@ main {
 }
 
 .boas-vindas h1 {
+    font-family: Georgia, serif;
     font-size: 32px;
     margin-bottom: 12px;
+    color: #51418A;
 }
 
 .boas-vindas h3 {
+    font-family: Georgia, serif;
+    font-weight: 400;
     margin-bottom: 8px;
 }
 
 .mensagem {
-    background-color: #ddc5f5;
+    background-color: #EDE3F5;
     padding: 30px;
     border-radius: 15px;
     margin-bottom: 35px;
@@ -89,16 +92,24 @@ main {
 
 .mensagem h2 {
     font-size: 45px;
+    color: #9275AE;
+}
+
+.mensagem h3 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    color: #51418A;
 }
 
 .mensagem p {
     margin: 12px 0 20px;
+    color: #71677D;
 }
 
 .mensagem a {
     text-decoration: none;
-    background-color: #8051b5;
-    color: white;
+    background-color: #51418A;
+    color: #FFFFFF;
     padding: 10px 15px;
     border-radius: 20px;
 }
@@ -110,7 +121,7 @@ main {
 }
 
 .card {
-    background-color: #c9a5f0;
+    background-color: #E5D9EF;
     padding: 25px;
     border-radius: 15px;
     text-align: center;
@@ -120,54 +131,88 @@ main {
 .card h2 {
     font-size: 32px;
     margin-bottom: 12px;
+    color: #9275AE;
 }
 
 .card h3 {
+    font-family: 'Segoe UI', sans-serif;
     font-size: 17px;
+    font-weight: 600;
     margin-bottom: 12px;
+    color: #51418A;
 }
 
 .card p {
     font-size: 14px;
     margin-bottom: 20px;
+    color: #71677D;
 }
 
 .card a {
     text-decoration: none;
-    background-color: #8051b5;
-    color: white;
+    background-color: #51418A;
+    color: #FFFFFF;
     padding: 9px 12px;
     border-radius: 20px;
     font-size: 13px;
 }
 
+.card img{
+    width: 30px;
+    margin: 5% 0 3% 0;
+}
+
 .jornada {
-    background-color: #e8dafa;
+    background-color: #F0EAF5;
     padding: 25px;
     border-radius: 15px;
 }
 
 .jornada h2 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    color: #51418A;
     margin-bottom: 10px;
 }
 
 .jornada h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 500;
     margin-bottom: 10px;
 }
 
-/* RODAPÉ PADRÃO YOUVERSE */
+.jornada p {
+    color: #71677D;
+}
+
 
 footer {
     min-height: 60px;
-
     margin-top: auto;
-
-    border-top: 2px solid #D1B8F0;
-
+    border-top: 2px solid #D8CCDF;
     text-align: center;
-
     padding: 20px;
-
-    color: #625873;
+    color: #71677D;
     font-size: 13px;
+}
+
+
+.boas-vindas h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #51418A;
+}
+
+.boas-vindas h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.mensagem h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    color: #51418A;
 }

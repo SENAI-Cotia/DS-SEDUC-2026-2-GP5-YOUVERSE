@@ -90,6 +90,11 @@ h3 {
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
+    width: 100%;
+}
+
+.sentimentos-input{
+    margin: 20px;
 }
 
 .sentimentos label {
@@ -97,10 +102,12 @@ h3 {
     padding: 15px;
     border-radius: 12px;
     cursor: pointer;
+    margin: 10px;
 }
 
 .sentimentos label:hover {
     background-color: #DCD2FA;
+    transition: 0.2s;
 }
 
 textarea {
