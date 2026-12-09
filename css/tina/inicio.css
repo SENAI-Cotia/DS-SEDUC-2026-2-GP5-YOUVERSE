@@ -1,128 +1,218 @@
-body {
+
+* {
     margin: 0;
-    font-family: Arial;
-    background-color: #faf7ff;
-    color: #40345a;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FAF8FC;
+    color: #302747;
+}
+
+
 header {
-    background-color: #e8dcf8;
-    padding: 15px;
+    background-color: #FFFFFF;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    box-shadow: 0 2px 10px #0000000D;
+}
+
+header > img {
+    width: 220px;
+    grid-column: 1;
 }
 
 nav {
-    text-align: center;
+    grid-column: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
 }
 
 nav a {
-    color: #40345a;
     text-decoration: none;
+    color: #51418A;
+
     padding: 12px;
-    margin: 5px;
-    display: inline-block;
+    border-radius: 12px;
+
     font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+
+    transition: 0.2s;
 }
 
 nav a:hover {
-    background-color: #d9c5ef;
-    border-radius: 8px;
+    background-color: #E8DFF1;
+    transform: translateY(-2px);
 }
 
-.principal {
+
+main {
     width: 85%;
-    margin: auto;
-    padding: 25px;
+    margin: 40px auto;
 }
 
-.boasvindas {
-    background-color: #e8dcf8;
-    padding: 35px;
-    margin-top: 15px;
-    border-radius: 12px;
+.boas-vindas {
+    margin-bottom: 25px;
 }
 
-.boasvindas h1 {
-    color: #604982;
-    font-size: 25px;
+.boas-vindas h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #51418A;
 }
 
-.boasvindas p {
-    font-size: 15px;
-    line-height: 1.5;
+.boas-vindas h3 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    margin-bottom: 8px;
 }
 
-.boasvindas a {
-    color: #604982;
-    font-weight: bold;
+.mensagem {
+    background-color: #EDE3F5;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.mensagem h2 {
+    font-size: 45px;
+    color: #9275AE;
+}
+
+.mensagem h3 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    color: #51418A;
+}
+
+.mensagem p {
+    margin: 12px 0 20px;
+    color: #71677D;
+}
+
+.mensagem a {
     text-decoration: none;
+    background-color: #51418A;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border-radius: 20px;
 }
 
-.sobre {
-    padding: 20px 5px;
-    margin-top: 20px;
-}
-
-.sobre h2 {
-    color: #604982;
-}
-
-.sobre p {
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-.titulo {
-    color: #604982;
-    margin-top: 25px;
-}
-
-.cards {
-    text-align: center;
+.cartoes {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
 }
 
 .card {
-    background-color: #d9c5ef;
-    width: 25%;
-    height: 120px;
-    padding: 18px;
-    margin: 8px;
-    display: inline-block;
-    vertical-align: top;
-    text-align: left;
-    border-radius: 12px;
+    background-color: #E5D9EF;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    flex: 1;
+}
+
+.card h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #9275AE;
 }
 
 .card h3 {
-    color: #604982;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #51418A;
 }
 
 .card p {
     font-size: 14px;
-    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #71677D;
 }
 
-.mensagem {
-    background-color: #e8dcf8;
+.card a {
+    text-decoration: none;
+    background-color: #51418A;
+    color: #FFFFFF;
+    padding: 9px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.card img{
+    width: 30px;
+    margin: 5% 0 3% 0;
+}
+
+.jornada {
+    background-color: #F0EAF5;
     padding: 25px;
-    margin-top: 30px;
-    border-radius: 12px;
-    text-align: center;
+    border-radius: 15px;
 }
 
-.mensagem h2 {
-    color: #604982;
-    font-size: 20px;
+.jornada h2 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    color: #51418A;
+    margin-bottom: 10px;
 }
 
-.mensagem p {
-    font-size: 14px;
+.jornada h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 500;
+    margin-bottom: 10px;
 }
+
+.jornada p {
+    color: #71677D;
+}
+
 
 footer {
-    background-color: #e8dcf8;
+    min-height: 60px;
+    margin-top: auto;
+    border-top: 2px solid #D8CCDF;
     text-align: center;
-    padding: 15px;
-    margin-top: 30px;
+    padding: 20px;
+    color: #71677D;
     font-size: 13px;
+}
+
+
+.boas-vindas h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #51418A;
+}
+
+.boas-vindas h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.mensagem h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    color: #51418A;
 }
