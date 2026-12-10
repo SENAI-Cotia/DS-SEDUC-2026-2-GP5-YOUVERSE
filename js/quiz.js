@@ -100,7 +100,7 @@ botaoProximo.addEventListener("click", () => {
 
     } else {
 
-        window.location.href = "login.html";
+        window.location.href = "../sofia";
 
     }
 
