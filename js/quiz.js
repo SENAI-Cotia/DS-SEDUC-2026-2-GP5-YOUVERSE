@@ -100,7 +100,7 @@ botaoProximo.addEventListener("click", () => {
 
     } else {
 
-        window.location.href = "../sofia";
+        window.location.href = "../sofia/carrosel.html";
 
     }
 
