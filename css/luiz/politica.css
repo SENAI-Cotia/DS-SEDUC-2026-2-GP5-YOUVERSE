@@ -10,6 +10,57 @@ body {
   color: #17133D; 
   line-height: 1.6;
 }
+body {
+    background-color: #FAF8FC;
+    color: #302747;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+header {
+    background-color: #FFFFFF;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    box-shadow: 0 2px 10px #0000000D;
+}
+
+header > img {
+    width: 220px;
+    grid-column: 1;
+}
+
+nav {
+    grid-column: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #51418A;
+
+    padding: 12px;
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background-color: #E8D9FC;
+    transform: translateY(-2px);
+}
+
 
 .container {
   max-width: 850px;
@@ -17,17 +68,6 @@ body {
   padding: 0 20px;
 }
 
-.cabecalho {
-  background-color: #FFFFFF;
-  border-bottom: 1px solid #D1C5F5; 
-  padding: 20px 0;
-}
-
-.cabecalho .container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
 
 .logo {
   font-size: 24px;
