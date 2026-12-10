@@ -1,1 +1,96 @@
-body.ciencia{--fundo:#f0f7f8;--fundo-detalhe:#e5f0f3;--cabecalho:#eaf5f7;--destaque:#367d91;--borda:#c9e1e6;--habilidade:#e5f0f3;--conclusao:#d8eaf0}.ciencia .apresentacao{background:radial-gradient(circle at 85% 25%,#d5d0ef 0,transparent 25%),linear-gradient(120deg,#ddf1f3,#bde8ed)}.ciencia h1,.ciencia h2{color:#286477}.ciencia .area:hover{border-color:#8980be;box-shadow:0 10px 25px #8980be33}.ciencia .habilidade{border-color:var(--borda);color:#286477}.ciencia .conclusao{background:linear-gradient(120deg,#d8eaf0,#e8e3f5)}.ciencia .botao{background:#367d91}.ciencia .botao:hover{background:#286477}.ciencia .rodape{background:#286477}.ciencia .rodape h2{color:#fff}.ciencia .navegacao-areas .ativo{background:#8980be;border-color:#8980be}
+
+
+/* PALETA PRINCIPAL */
+
+body.index {
+    --fundo: #f5effb;
+    --fundo-detalhe: #eae0f5;
+    --cabecalho: #e8dcf3;
+    --destaque: #936bb5;
+    --borda: #dfcdee;
+    --habilidade: #eee4f6;
+    --conclusao: #e5d4f1;
+}
+
+/* APRESENTAÇÃO */
+
+.index .apresentacao {
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            #d9c1ec 0,
+            transparent 25%
+        ),
+        linear-gradient(
+            120deg,
+            var(--fundo),
+            var(--fundo-detalhe)
+        );
+}
+
+/* TÍTULOS */
+
+.index h1,
+.index h2 {
+    color: #49345f;
+}
+
+/* UNIVERSOS */
+
+.index .universos {
+    background: var(--fundo);
+}
+
+.index .card {
+    border: 1px solid var(--borda);
+    transition: 0.3s ease;
+}
+
+.index .card:hover {
+    transform: translateY(-5px);
+}
+
+/* CORES DOS UNIVERSOS */
+
+.index .card.artes {
+    background: #eee4f6;
+    border-color: #dfcdee;
+}
+
+.index .card.ciencia {
+    background: #e5f0f3;
+    border-color: #c9e1e6;
+}
+
+.index .card.sociedade {
+    background: #f5e9ee;
+    border-color: #ead3dd;
+}
+
+.index .card.natureza {
+    background: #e8f0e4;
+    border-color: #d3e2cc;
+}
+
+/* SOBRE O YOUVERSE */
+
+.index .sobre {
+    background: var(--fundo-detalhe);
+}
+
+/* BOTÃO */
+
+.index .botao {
+    background: var(--destaque);
+}
+
+.index .botao:hover {
+    background: #79549b;
+}
+
+/* RODAPÉ */
+
+.index footer {
+    background: var(--cabecalho);
+    border-top: 1px solid var(--borda);
+}

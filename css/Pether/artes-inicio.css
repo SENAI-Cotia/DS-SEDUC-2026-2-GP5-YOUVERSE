@@ -1,1 +1,197 @@
-body.artes{--fundo:#f5effb;--fundo-detalhe:#eae0f5;--cabecalho:#e8dcf3;--destaque:#936bb5;--borda:#dfcdee;--habilidade:#eee4f6;--conclusao:#e5d4f1}.artes .apresentacao{background:radial-gradient(circle at 85% 25%,#d9c1ec 0,transparent 25%),linear-gradient(120deg,#f5effb,#eae0f5)}.artes .area:hover{border-color:#c5a5dd}.artes .habilidade{border-color:#ddc9ed}
+
+/* PALETA DE CORES */
+
+body.artes {
+    --fundo: #f5effb;
+    --fundo-detalhe: #eae0f5;
+    --cabecalho: #e8dcf3;
+    --destaque: #936bb5;
+    --borda: #dfcdee;
+    --habilidade: #eee4f6;
+    --conclusao: #e5d4f1;
+
+    background: var(--fundo);
+}
+
+/* APRESENTAÇÃO */
+
+.artes .apresentacao {
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            #d9c1ec 0,
+            transparent 25%
+        ),
+        linear-gradient(
+            120deg,
+            var(--fundo),
+            var(--fundo-detalhe)
+        );
+}
+
+.artes .apresentacao h1 {
+    color: #49345f;
+}
+
+.artes .apresentacao h3 {
+    color: var(--destaque);
+}
+
+.artes .apresentacao p {
+    color: #665674;
+}
+
+/* EXPLORANDO */
+
+.artes .explorando {
+    background: var(--fundo);
+}
+
+.artes .explorando h2 {
+    color: #49345f;
+}
+
+.artes .explorando h4 {
+    color: var(--destaque);
+}
+
+/* NAVEGAÇÃO ENTRE UNIVERSOS */
+
+.artes .navegacao-areas a {
+    background: #fff;
+    border-color: var(--borda);
+    color: #514260;
+}
+
+.artes .navegacao-areas a:hover,
+.artes .navegacao-areas a.ativo {
+    background: var(--destaque);
+    border-color: var(--destaque);
+    color: #fff;
+}
+
+/* CARDS DAS ÁREAS */
+
+.artes .area {
+    background: #fff;
+    border-color: var(--borda);
+    transition: .3s ease;
+}
+
+.artes .area:hover {
+    border-color: #c5a5dd;
+    box-shadow: 0 10px 25px #936bb522;
+    transform: translateY(-5px);
+}
+
+.artes .area-imagem {
+    background: var(--fundo-detalhe);
+}
+
+.artes .area h3 {
+    color: #49345f;
+}
+
+.artes .area p {
+    color: #756b7e;
+}
+
+/* POSSIBILIDADES */
+
+.artes .possibilidades {
+    background: var(--fundo-detalhe);
+}
+
+.artes .possibilidades h2 {
+    color: #49345f;
+}
+
+.artes .possibilidades li {
+    color: #514260;
+}
+
+/* DESENVOLVIMENTO */
+
+.artes .desenvolvimento {
+    background: var(--fundo);
+}
+
+.artes .desenvolvimento h2 {
+    color: #49345f;
+}
+
+.artes .habilidade {
+    background: var(--habilidade);
+    border-color: var(--borda);
+    color: #514260;
+    transition: .3s ease;
+}
+
+.artes .habilidade:hover {
+    background: #e5d4f1;
+    border-color: #c5a5dd;
+}
+
+/* CONCLUSÃO */
+
+.artes .conclusao {
+    background: linear-gradient(
+        120deg,
+        #e5d4f1,
+        #eee4f6
+    );
+}
+
+.artes .conclusao h2 {
+    color: #49345f;
+}
+
+.artes .conclusao p {
+    color: #665674;
+}
+
+.artes .botao {
+    background: #936bb5;
+    color: #fff;
+}
+
+.artes .botao:hover {
+    background: #79549b;
+}
+
+/* RODAPÉ */
+
+.artes .rodape {
+    background: #e8dcf3;
+    border-top: 1px solid var(--borda);
+}
+
+.artes .rodape h2 {
+    color: #514260;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .artes .areas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .artes .areas {
+        grid-template-columns: 1fr;
+    }
+
+    .artes .area-imagem {
+        height: 190px;
+    }
+
+    .artes .navegacao-areas {
+        justify-content: center;
+    }
+
+    .artes .habilidades {
+        justify-content: center;
+    }
+}

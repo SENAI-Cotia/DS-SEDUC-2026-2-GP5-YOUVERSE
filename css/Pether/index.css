@@ -1,240 +1,698 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* ========================================
+   YOUVERSE — UNIVERSO DE POSSIBILIDADES
+   CSS ESPECÍFICO DA PÁGINA INDEX
+======================================== */
 
-* {
+
+/* ========================================
+   AJUSTES DO INDEX SOBRE O CSS GLOBAL
+======================================== */
+
+/* Remove os limites gerais do conteúdo */
+
+.pagina-index main {
+    width: 100%;
+    max-width: none;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-:root {
-    --cor-destaque: #2a2271;
-    --cor-principal: #68447e;
-    --cor-fundo: #f8f6fa;
-    --cor-detalhe: #eee5f6;
-    --cor-texto: #645d67;
-}
+/* Remove o espaço extra entre as seções */
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    line-height: 1.6;
-}
-
-/* CABEÇALHO */
-
-.cabecalho {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 8%;
-    background-color: var(--cor-principal);
-}
-
-.cabecalho h2 {
-    color: white;
-}
-
-.cabecalho nav {
-    display: flex;
-    gap: 30px;
-
-}
-
-.cabecalho nav a {
-    text-decoration: none;
-    color: white
-}
-
-/* APRESENTAÇÃO */
-
-.apresentacao {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    padding: 80px 10%;
-}
-
-.texto-apresentacao {
-    flex: 1;
-}
-
-.subtitulo {
-    color: var(--cor-principal);
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.texto-apresentacao h1 {
-    color:var(--cor-destaque);
-    font-size: 48px;
-    line-height: 1.2;
-    margin: 20px 0;
-}
-
-.texto-apresentacao p {
-    margin-bottom: 30px;
-    max-width: 480px;
-}
-
-.imagem-apresentacao {
-    flex: 1;
-}
-
-.imagem-apresentacao img {
+.pagina-index main > section {
     width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 20px;
-    border: solid ;color: #51435b;
+    margin: 0;
 }
 
-/* BOTÃO */
+/* ========================================
+   APRESENTAÇÃO
+======================================== */
 
-.botao {
-    display: inline-block;
-    padding: 13px 25px;
-    background-color: var(--cor-principal);
-    color: white;
-    text-decoration: none;
-    border-radius: 25px;
-    transition: 0.3s;
+.pagina-index .apresentacao {
+    width: 100%;
+    min-height: 570px;
+    padding: 70px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+
+    background: linear-gradient(
+        120deg,
+        #F5EFFB,
+        #EAE0F5
+    );
+
+    border-radius: 0;
 }
 
-.botao:hover {
-    opacity: 0.8;
+/* TEXTO */
+
+.pagina-index .texto-apresentacao {
+    flex: 1;
+    max-width: 570px;
 }
 
-/* UNIVERSOS */
+/* ÁREA DA IMAGEM */
 
-.universos {
-    padding: 70px 10%;
-    background-color: #f0ebf4;
+.pagina-index .imagem-apresentacao {
+    flex: 1.2;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.sobre h2 {
-    color:var(--cor-destaque);
-    font-size: 30px;
-    margin: 15px 0;
-}
+/* IMAGEM */
 
-.descricao {
-    margin-bottom: 30px;
-}
-
-.cards-universos {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.card {
+.pagina-index .imagem-apresentacao img {
     display: block;
-    padding: 30px;
+
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    max-height: none;
+
+    object-fit: contain;
+
+    border: none;
     border-radius: 16px;
-    text-decoration: none;
-    color: inherit;
-    transition: transform 0.3s;
+    padding: 0;
+
+    background: transparent;
+
+    filter: drop-shadow(0 12px 18px #49345F20);
+
+    transition: transform .3s ease;
 }
 
-.card:hover {
+.pagina-index .imagem-apresentacao img:hover {
     transform: translateY(-5px);
 }
 
-.card span {
-    font-size: 35px;
+
+/* ========================================
+   1. CONFIGURAÇÕES DA PÁGINA
+======================================== */
+
+.pagina-index {
+    --fundo: #FAF8FC;
+    --fundo-detalhe: #EAE0F5;
+    --cabecalho: #FFFFFF;
+    --destaque: #936BB5;
+    --borda: #DFCDEE;
+    --habilidade: #EEE4F6;
+    --conclusao: #E5D4F1;
+
+    background: #FAF8FC;
+    color: #392B4B;
 }
 
-.card h3 {
-    margin: 10px 0;
+.pagina-index main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
 }
 
-.card strong {
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+.pagina-index .cabecalho {
+    width: 100%;
+    min-height: 85px;
+
+    background-color: #FFFFFF;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    box-shadow: 0 2px 10px #0000000D;
+
+    position: relative;
+    z-index: 10;
+}
+
+
+/* LOGO */
+
+.pagina-index .cabecalho .logo {
+    grid-column: 1;
+
+    display: flex;
+    align-items: center;
+}
+
+.pagina-index .cabecalho .logo img {
+    width: 220px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* NAVEGAÇÃO */
+
+.pagina-index .cabecalho .navegacao {
+    grid-column: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.pagina-index .cabecalho .navegacao a {
+    text-decoration: none;
+    color: #51418A;
+
+    padding: 12px;
+    border-radius: 12px;
+
+    font-size: 14px;
+    white-space: nowrap;
+
+    transition: 0.2s;
+}
+
+.pagina-index .cabecalho .navegacao a:hover {
+    background-color: #E8D9FC;
+    transform: translateY(-2px);
+}
+
+.pagina-index .cabecalho .navegacao a.ativo {
+    background-color: #F2EAFB;
+    color: #51418A;
+}
+
+
+/* ========================================
+   3. APRESENTAÇÃO
+======================================== */
+
+.pagina-index .apresentacao {
+    width: 100%;
+    min-height: 520px;
+
+    margin: 0;
+    padding: 75px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #F5EFFB,
+        #EAE0F5
+    );
+}
+
+
+/* TEXTO DA APRESENTAÇÃO */
+
+.pagina-index .texto-apresentacao {
+    flex: 1;
+    max-width: 570px;
+}
+
+.pagina-index .subtitulo {
     display: inline-block;
-    margin-top: 15px;
+
+    margin-bottom: 18px;
+
+    color: #936BB5;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
-/* CORES DOS CARDS */
+.pagina-index .texto-apresentacao h1 {
+    max-width: 550px;
 
-.card.artes {
-    background-color: #dec6f2;
-    color: #68447e;
+    margin-bottom: 22px;
+
+    color: #49345F;
+
+    font-size: clamp(40px, 5vw, 62px);
+    line-height: 1.12;
 }
 
-.card.ciencia {
-    background-color: #9cbee56d;
-    color: #315b83;
+.pagina-index .texto-apresentacao h1 span {
+    color: #936BB5;
 }
 
-.card.sociedade {
-    background-color: #dbd39599;
-    color: #8d553a;
+.pagina-index .texto-apresentacao p {
+    max-width: 490px;
+
+    margin-bottom: 30px;
+
+    color: #766780;
+
+    font-size: 16px;
+    line-height: 1.8;
 }
 
-.card.natureza {
-    background-color: #cfe7b383;
-    color: #36543b;
+
+
+/* ========================================
+   IMAGEM DA APRESENTAÇÃO
+======================================== */
+
+.pagina-index .imagem-apresentacao {
+    flex: 1.2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
 }
 
-/* SOBRE */
+.pagina-index .imagem-apresentacao img {
+    display: block;
 
-.sobre {
-    padding: 70px 10%;
-    max-width: 1100px;
+    width: 100%;
+    max-width: 650px;
+    height: 390px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 24px;
+    border: 3px solid #FFFFFF;
+
+    box-shadow:
+        0 12px 30px #49345F20,
+        0 0 0 6px #E9DDF3;
+
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
-.sobre p {
-    max-width: 750px;
+/* EFEITO AO PASSAR O MOUSE */
+
+.pagina-index .imagem-apresentacao img:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 18px 35px #49345F25,
+        0 0 0 6px #DCC8ED;
 }
 
-/* RODAPÉ */
 
-footer {
-    background-color: var(--cor-principal);
-    color: rgb(248, 248, 248);
+/* ========================================
+   6. SEÇÃO DOS UNIVERSOS
+======================================== */
+
+.pagina-index .universos {
+    width: 100%;
+
+    margin: 0;
+    padding: 90px 10%;
+
+    display: block;
+
     text-align: center;
-    padding: 25px;
+
+    background: #FAF7FD;
 }
 
-/* RESPONSIVIDADE */
 
-@media (max-width: 700px) {
+/* TÍTULO E DESCRIÇÃO */
 
-    .cabecalho {
-        flex-direction: column;
+.pagina-index .titulo-universos {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto 45px;
+}
+
+.pagina-index .titulo-universos .subtitulo {
+    margin-bottom: 15px;
+}
+
+.pagina-index .titulo-universos h2 {
+    margin-bottom: 15px;
+
+    color: #49345F;
+
+    font-size: clamp(28px, 3.5vw, 38px);
+    line-height: 1.2;
+}
+
+.pagina-index .descricao {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #81748A;
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   7. CARDS DOS UNIVERSOS
+======================================== */
+
+.pagina-index .cards-universos {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+
+    text-align: left;
+}
+
+
+/* CARD INDIVIDUAL */
+
+.pagina-index .card {
+    min-width: 0;
+    min-height: 260px;
+
+    padding: 28px 23px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    border: 1px solid transparent;
+    border-radius: 18px;
+
+    color: #49345F;
+    text-decoration: none;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.pagina-index .card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 25px #392B4B15;
+}
+
+
+/* ÍCONES */
+
+.pagina-index .icone-card {
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF80;
+    border-radius: 14px;
+}
+
+.pagina-index .icone-card span {
+    font-size: 27px;
+}
+
+
+/* TÍTULOS */
+
+.pagina-index .card h3 {
+    margin-bottom: 10px;
+
+    color: #49345F;
+
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+
+/* DESCRIÇÕES */
+
+.pagina-index .card p {
+    margin-bottom: 22px;
+
+    color: #756982;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* LINK EXPLORAR */
+
+.pagina-index .card strong {
+    margin-top: auto;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   8. CORES DOS UNIVERSOS
+======================================== */
+
+/* ARTES */
+
+.pagina-index .card.artes {
+    background: #EEE4F6;
+    border-color: #E2D2EE;
+}
+
+.pagina-index .card.artes .icone-card span,
+.pagina-index .card.artes strong {
+    color: #936BB5;
+}
+
+
+/* CIÊNCIA */
+
+.pagina-index .card.ciencia {
+    background: #E5F0F3;
+    border-color: #D1E4E9;
+}
+
+.pagina-index .card.ciencia .icone-card span,
+.pagina-index .card.ciencia strong {
+    color: #367D91;
+}
+
+
+/* SOCIEDADE */
+
+.pagina-index .card.sociedade {
+    background: #F5E9EE;
+    border-color: #EBD9E1;
+}
+
+.pagina-index .card.sociedade .icone-card span,
+.pagina-index .card.sociedade strong {
+    color: #B47791;
+}
+
+
+/* NATUREZA */
+
+.pagina-index .card.natureza {
+    background: #E8F0E4;
+    border-color: #D7E4D0;
+}
+
+.pagina-index .card.natureza .icone-card span,
+.pagina-index .card.natureza strong {
+    color: #6C9467;
+}
+
+
+/* ========================================
+   9. SOBRE O YOUVERSE
+======================================== */
+
+.pagina-index .sobre {
+    width: 100%;
+
+    margin: 0;
+    padding: 85px 15%;
+
+    text-align: center;
+
+    background: #EAE0F5;
+}
+
+.pagina-index .sobre h2 {
+    margin-bottom: 20px;
+
+    color: #49345F;
+
+    font-size: clamp(26px, 3vw, 35px);
+}
+
+.pagina-index .sobre p {
+    max-width: 780px;
+
+    margin: 0 auto;
+
+    color: #756982;
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ========================================
+   10. RODAPÉ
+======================================== */
+
+.pagina-index .rodape {
+    width: 100%;
+
+    margin: 0;
+    padding: 28px 15px;
+
+    background: #E1D3ED;
+
+    text-align: center;
+}
+
+.pagina-index .rodape p {
+    color: #69517E;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   11. RESPONSIVIDADE — TABLETS
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .pagina-index .cabecalho {
+        grid-template-columns: 1fr;
+        justify-items: center;
         gap: 15px;
     }
 
-    .cabecalho nav {
-        gap: 15px;
+    .pagina-index .cabecalho .logo,
+    .pagina-index .cabecalho .navegacao {
+        grid-column: 1;
+    }
+
+    .pagina-index .cabecalho .navegacao {
         flex-wrap: wrap;
-        justify-content: center;
     }
 
-    .apresentacao {
+}
+
+
+@media (max-width: 1000px) {
+
+    .pagina-index .apresentacao {
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .pagina-index .imagem-apresentacao img {
+        max-width: 380px;
+        height: 320px;
+    }
+
+    .pagina-index .cards-universos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ========================================
+   12. RESPONSIVIDADE — CELULARES
+======================================== */
+
+@media (max-width: 650px) {
+
+    /* CABEÇALHO */
+
+    .pagina-index .cabecalho {
+        padding: 18px 5%;
+    }
+
+    .pagina-index .cabecalho .logo img {
+        width: 170px;
+    }
+
+    .pagina-index .cabecalho .navegacao {
+        gap: 4px;
+    }
+
+    .pagina-index .cabecalho .navegacao a {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+
+    /* APRESENTAÇÃO */
+
+    .pagina-index .apresentacao {
         flex-direction: column;
-        padding: 50px 7%;
+
+        padding: 55px 7%;
+
+        text-align: center;
+        gap: 35px;
     }
 
-    .texto-apresentacao h1 {
-        font-size: 36px;
+    .pagina-index .texto-apresentacao h1 {
+        font-size: 38px;
     }
 
-    .imagem-apresentacao img {
-        height: 250px;
+    .pagina-index .texto-apresentacao p {
+        margin-left: auto;
+        margin-right: auto;
     }
 
-    .universos {
-        padding: 50px 7%;
+    .pagina-index .imagem-apresentacao {
+        width: 100%;
     }
 
-    .cards-universos {
+    .pagina-index .imagem-apresentacao img {
+        max-width: 300px;
+        height: 260px;
+    }
+
+
+    /* UNIVERSOS */
+
+    .pagina-index .universos {
+        padding: 65px 7%;
+    }
+
+    .pagina-index .cards-universos {
         grid-template-columns: 1fr;
     }
 
-    .sobre {
-        padding: 50px 7%;
+    .pagina-index .card {
+        min-height: 230px;
     }
+
+
+    /* SOBRE */
+
+    .pagina-index .sobre {
+        padding: 65px 7%;
+    }
+
 }
