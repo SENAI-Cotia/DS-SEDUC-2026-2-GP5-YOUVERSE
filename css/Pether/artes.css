@@ -1,0 +1,359 @@
+
+/* ========================================
+   YOUVERSE — UNIVERSO 01
+   ARTES E CRIATIVIDADE
+======================================== */
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.artes {
+    background-color: #FFF7FA;
+    color: #493642;
+    font-family: 'Arial', sans-serif;
+}
+
+/* PALETA DE CORES */
+
+:root {
+    --rosa-principal: #D99BB8;
+    --rosa-claro: #F8E5EF;
+    --rosa-fundo: #FFF7FA;
+    --rosa-escuro: #A76C91;
+    --texto: #493642;
+    --branco: #FFFFFF;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.cabecalho {
+    width: 100%;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #FFF7FA;
+    border-bottom: 1px solid #F0D5E3;
+}
+
+.cabecalho h2 {
+    font-size: 25px;
+    color: #743F60;
+    letter-spacing: 1px;
+}
+
+.cabecalho nav {
+    display: flex;
+    gap: 35px;
+}
+
+.cabecalho nav a {
+    color: var(--texto);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.cabecalho nav a:hover {
+    color: var(--rosa-escuro);
+}
+
+/* ========================================
+   APRESENTAÇÃO
+======================================== */
+
+.apresentacao {
+    min-height: 440px;
+    padding: 65px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #FCEAF2,
+        #EBC6D7
+    );
+}
+
+.texto-apresentacao {
+    width: 50%;
+}
+
+.subtitulo {
+    color: var(--rosa-escuro);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.texto-apresentacao h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.1;
+
+    color: #743F60;
+    margin: 25px 0;
+}
+
+.texto-apresentacao p {
+    max-width: 450px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+
+/* ========================================
+   ÁREAS DE EXPLORAÇÃO
+======================================== */
+
+.explorar {
+    padding: 65px 8%;
+}
+
+.explorar h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+
+    margin: 18px 0 35px;
+    color: #743F60;
+}
+
+/* CARDS */
+
+.areas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.area {
+    background-color: #F8E5EF;
+    border: 1px solid #EBC6D7;
+
+    border-radius: 18px;
+    padding: 30px 20px;
+
+    text-align: center;
+    transition: 0.3s;
+}
+
+.area:hover {
+    transform: translateY(-8px);
+    background-color: #F2D5E4;
+
+    box-shadow: 0 10px 25px #D99BB833;
+}
+
+.icone {
+    display: block;
+    font-size: 38px;
+    color: #B76D96;
+    margin-bottom: 15px;
+}
+
+.area h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #743F60;
+    margin-bottom: 10px;
+}
+
+.area p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #715665;
+}
+
+/* ========================================
+   PROFISSÕES
+======================================== */
+
+.profissoes {
+    margin: 0 8% 55px;
+    padding: 35px;
+
+    background-color: #F8E5EF;
+    border-radius: 20px;
+
+    border-left: 5px solid #D99BB8;
+}
+
+.profissoes h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+
+    color: #743F60;
+    margin: 15px 0;
+}
+
+.profissoes p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #715665;
+}
+
+/* ========================================
+   CURIOSIDADE
+======================================== */
+
+.curiosidade {
+    margin: 0 8% 65px;
+    padding: 35px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        120deg,
+        #FCEAF2,
+        #F2D5E4
+    );
+
+    border-radius: 20px;
+}
+
+.texto-curiosidade {
+    max-width: 650px;
+}
+
+.curiosidade h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+
+    color: #743F60;
+    margin: 15px 0;
+}
+
+.curiosidade p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.icone-curiosidade {
+    font-size: 65px;
+    color: #B76D96;
+    padding: 15px;
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    padding: 25px;
+    text-align: center;
+
+    background-color: #743F60;
+    color: white;
+
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 850px) {
+
+    .apresentacao {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .texto-apresentacao,
+    .imagem-apresentacao {
+        width: 100%;
+    }
+
+    .areas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+    }
+
+    .cabecalho nav a {
+        font-size: 11px;
+    }
+
+    .apresentacao {
+        padding: 45px 7%;
+    }
+
+    .texto-apresentacao h1 {
+        font-size: 40px;
+    }
+
+    .explorar {
+        padding: 45px 7%;
+    }
+
+    .explorar h2 {
+        font-size: 28px;
+    }
+
+    .areas {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .area {
+        padding: 22px 12px;
+    }
+
+    .profissoes,
+    .curiosidade {
+        margin-left: 7%;
+        margin-right: 7%;
+    }
+
+    .curiosidade {
+        padding: 25px;
+    }
+
+    .icone-curiosidade {
+        display: none;
+    }
+
+    .card-universo-imagem {
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.card-universo-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+}

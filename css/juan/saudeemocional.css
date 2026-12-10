@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    color: #17133D;
+}
+
+/* HEADER */
+body {
+    background: #FAF8FC;
+    color: #302747;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+header {
+    background-color: #FFFFFF;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    box-shadow: 0 2px 10px #0000000D;
+}
+
+header > img {
+    width: 220px;
+    grid-column: 1;
+}
+
+nav {
+    grid-column: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #51418A;
+
+    padding: 12px;
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background-color: #E8D9FC;
+    transform: translateY(-2px);
+}
+/* INICIO */
+
+.inicio {
+    margin-left: 5%;
+    padding: 90px 10px;
+}
+
+.etiqueta {
+    background-color: #DCD2FA;
+    color: #6546B5;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.inicio h2 {
+    color: #17133D;
+    font-size: 38px;
+    margin: 30px 0 15px;
+}
+
+.inicio p {
+    color: #77738B;
+    font-size: 17px;
+    margin-bottom: 30px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #6546B5;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #35216F;
+    transform: translateY(-3px);
+}
+
+/* DESCOBRIR */
+
+.descobrir {
+    background-color: #F3F0FC;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.descobrir h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.subtitulo {
+    color: #77738B;
+    margin: 15px 0 35px;
+    line-height: 1.6;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #D1C5F5;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 30%;
+    min-width: 230px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #D1C5F5;
+}
+
+.card span {
+    color: #6546B5;
+    font-size: 35px;
+}
+
+.card h3 {
+    color: #35216F;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #77738B;
+    line-height: 1.6;
+}
+
+/* DICAS */
+
+.dicas {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.dicas h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.dicas .card {
+    background-color: #F3F0FC;
+}
+
+/* REFLEXÃO */
+
+.reflexao {
+    text-align: center;
+    padding: 70px 8%;
+    background-color: #F3F0FC;
+}
+
+.reflexao h2 {
+    color: #35216F;
+    font-size: 30px;
+}
+
+.reflexao > p {
+    color: #77738B;
+    margin: 20px auto 35px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.mensagem {
+    background-color: #FFFFFF;
+    border: 1px solid #D1C5F5;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.mensagem span {
+    color: #6546B5;
+    font-size: 25px;
+}
+
+.mensagem h3 {
+    color: #35216F;
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+.mensagem p {
+    color: #77738B;
+    line-height: 1.7;
+}
+
+
+footer {
+    background-color: #FFFFFF;
+    border-top: 1px solid #D1C5F5;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    color: #6546B5;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #77738B;
+}
+
+footer span {
+    display: block;
+    color: #6546B5;
+    margin-top: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        margin-left: 0;
+        padding: 70px 8%;
+    }
+
+    .inicio h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .inicio h2 {
+        font-size: 27px;
+    }
+
+    .mensagem {
+        padding: 25px;
+    }
+
+}

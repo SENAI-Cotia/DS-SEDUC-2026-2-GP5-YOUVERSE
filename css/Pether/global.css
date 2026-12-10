@@ -1,0 +1,595 @@
+
+/* =========================================
+   YOUVERSE — CSS GLOBAL
+   Estrutura compartilhada entre as páginas
+========================================= */
+
+
+/* =========================================
+   1. RESET E CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: var(--fundo, #FAF8FC);
+    color: #302747;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+
+/* =========================================
+   2. CABEÇALHO
+========================================= */
+.cabecalho{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.cabecalho header {
+    background-color: #FFFFFF;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    box-shadow: 0 2px 10px #0000000D;
+}
+
+ .cabecalho header > img {
+    width: 220px;
+    grid-column: 1;
+}
+
+.cabecalho nav {
+    grid-column: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.cabecalho nav a {
+    text-decoration: none;
+    color: #51418A;
+
+    padding: 12px;
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+.cabecalho nav a:hover {
+    background-color: #E8D9FC;
+    transform: translateY(-2px);
+}
+/* =========================================
+   3. NAVEGAÇÃO
+========================================= */
+
+.navegacao,
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navegacao a,
+nav a {
+    color: #493D59;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color .3s ease;
+}
+
+.navegacao a:hover,
+nav a:hover {
+    color: var(--destaque, #936BB5);
+}
+
+
+/* =========================================
+   4. CONTEÚDO PRINCIPAL
+========================================= */
+
+main {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 35px 5%;
+}
+
+section {
+    width: 100%;
+    margin-bottom: 65px;
+}
+
+
+/* =========================================
+   5. APRESENTAÇÃO / HERO
+========================================= */
+
+.apresentacao {
+    min-height: 390px;
+    padding: 65px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+
+    background: var(--fundo-detalhe, #EEE7F5);
+    border-radius: 22px;
+}
+
+.apresentacao h1 {
+    max-width: 650px;
+    margin-bottom: 20px;
+
+    color: #392B4B;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.12;
+}
+
+.apresentacao p {
+    max-width: 550px;
+    color: #665B70;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.apresentacao img {
+    width: 42%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+
+/* =========================================
+   6. TÍTULOS DAS SEÇÕES
+========================================= */
+
+section h2 {
+    margin-bottom: 15px;
+    color: #392B4B;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+section h3 {
+    color: #49345F;
+}
+
+section > p {
+    color: #756B7E;
+}
+
+
+/* =========================================
+   7. EXPLORANDO OS UNIVERSOS
+========================================= */
+
+.explorando {
+    text-align: center;
+}
+
+.explorando > p {
+    margin-bottom: 25px;
+}
+
+.navegacao-areas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.navegacao-areas a {
+    padding: 10px 22px;
+
+    color: var(--destaque, #936BB5);
+    background: var(--habilidade, #EEE4F6);
+
+    border: 1px solid var(--borda, #DFCDEE);
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.navegacao-areas a:hover {
+    color: #FFFFFF;
+    background: var(--destaque, #936BB5);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   8. CARDS E ÁREAS DE INTERESSE
+========================================= */
+
+.areas,
+.universos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.area,
+.card {
+    min-width: 0;
+    overflow: hidden;
+
+    background: #FFFFFF;
+    border: 1px solid var(--borda, #E8DFF0);
+    border-radius: 18px;
+
+    transition: transform .3s ease,
+                box-shadow .3s ease,
+                border-color .3s ease;
+}
+
+.area:hover,
+.card:hover {
+    border-color: var(--destaque, #936BB5);
+    box-shadow: 0 10px 25px #392B4B18;
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   9. IMAGENS DOS CARDS — PADRÃO GLOBAL
+========================================= */
+
+.area-imagem {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: var(--fundo-detalhe, #EEE7F5);
+}
+
+.area-imagem img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .4s ease;
+}
+
+.area:hover .area-imagem img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   10. TEXTOS DOS CARDS
+========================================= */
+
+.area h3,
+.card h3 {
+    margin: 17px 18px 8px;
+    font-size: 18px;
+}
+
+.area p,
+.card p {
+    padding: 0 18px 20px;
+    color: #756B7E;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   11. POSSIBILIDADES
+========================================= */
+
+.possibilidades {
+    padding: 35px;
+    background: var(--fundo-detalhe, #EEE7F5);
+    border-radius: 20px;
+}
+
+.possibilidades h2 {
+    margin-bottom: 15px;
+}
+
+.possibilidades p {
+    color: #665B70;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   12. DESENVOLVIMENTO E HABILIDADES
+========================================= */
+
+.desenvolvimento {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.habilidades,
+.lista-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.habilidade {
+    padding: 13px 20px;
+
+    color: #49345F;
+    background: var(--habilidade, #EEE4F6);
+
+    border: 1px solid var(--borda, #E8DFF0);
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   13. CONCLUSÃO
+========================================= */
+
+.conclusao {
+    padding: 40px;
+    text-align: center;
+
+    background: var(--conclusao, #E5D4F1);
+    border-radius: 20px;
+}
+
+.conclusao h2 {
+    margin-bottom: 15px;
+}
+
+.conclusao p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    color: #554763;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   14. BOTÕES
+========================================= */
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 28px;
+
+    color: #FFFFFF;
+    background: var(--destaque, #936BB5);
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.botao:hover {
+    filter: brightness(.9);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   15. SEÇÃO SOBRE
+========================================= */
+
+.sobre {
+    padding: 40px;
+    text-align: center;
+    background: var(--fundo-detalhe, #EEE7F5);
+    border-radius: 20px;
+}
+
+.sobre p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #665B70;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   16. RODAPÉ
+========================================= */
+
+.rodape,
+footer {
+    width: 100%;
+    padding: 35px 7%;
+
+    color: #FFFFFF;
+    background: var(--destaque, #49345F);
+
+    text-align: center;
+}
+
+.rodape h2,
+footer h2 {
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+.rodape p,
+footer p {
+    color: #FFFFFF;
+    opacity: .9;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   17. RESPONSIVIDADE — TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .areas,
+    .universos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .apresentacao {
+        padding: 45px;
+        gap: 25px;
+    }
+
+    .apresentacao img {
+        width: 40%;
+    }
+
+    .cabecalho,
+    header {
+        padding: 15px 4%;
+    }
+
+    main {
+        padding: 30px 4%;
+    }
+}
+
+
+/* =========================================
+   18. RESPONSIVIDADE — CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .cabecalho,
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    .logo img,
+    .cabecalho img {
+        width: 125px;
+    }
+
+    .navegacao,
+    nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .navegacao a,
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        padding: 22px 5%;
+    }
+
+    section {
+        margin-bottom: 45px;
+    }
+
+    .apresentacao {
+        min-height: auto;
+        padding: 35px 25px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .apresentacao h1 {
+        font-size: 2.3rem;
+    }
+
+    .apresentacao p {
+        font-size: 15px;
+    }
+
+    .apresentacao img {
+        width: 100%;
+        max-height: 240px;
+    }
+
+    .areas,
+    .universos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .area-imagem {
+        height: 180px;
+    }
+
+    .possibilidades,
+    .conclusao,
+    .sobre {
+        padding: 25px 20px;
+    }
+
+    .navegacao-areas {
+        gap: 10px;
+    }
+
+    .navegacao-areas a {
+        padding: 9px 16px;
+        font-size: 13px;
+    }
+
+    .botao {
+        width: 100%;
+    }
+
+    .rodape,
+    footer {
+        padding: 28px 20px;
+    }
+}

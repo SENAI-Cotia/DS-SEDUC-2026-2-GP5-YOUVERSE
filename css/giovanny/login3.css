@@ -1,0 +1,88 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    background-image: url(/Images/fundo_login.png);
+    background-position: fixed;
+    background-repeat: none;
+    background-size: cover;
+}
+section{
+    display: flex;
+}
+.recepcao{
+    margin: auto;
+    max-width: 500px;
+}
+
+.texto{
+     h1{
+            font-size: 5vh;
+        }
+
+    p{
+                font-size: 3vh
+            }
+}
+.recepcao img{
+    max-width: 500px;
+}
+.container{
+    margin: auto;
+    width: 360px;
+    margin-top: 5%;
+    background-color: rgb(247, 246, 244, 0.5);
+    padding: 50px 50px 50px 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgb(8, 8, 8);
+}
+header{
+    margin: 0;
+    text-align: center;
+    margin-bottom: 20px ;
+}
+header img{
+    height: 100px;
+
+}
+.form{
+    display: flex;
+    flex-direction:column ;
+    gap: 3px;
+    margin-bottom : 15px;
+}
+
+input[type="password"],
+select{
+    max-width: 95%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #dedede;
+}
+
+.politica{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    font-size: 11px;
+    color: #17133d;
+    text-decoration: none;
+    margin-bottom: 3px;
+}
+.button{
+    text-decoration: none;        
+    display: flex;
+    justify-content: center ;
+    padding: 10px 100px 10px 100px;
+    background-color: #35216f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #6546b5;
+}
+.seta{
+    text-decoration: none;
+    font-size: 25px;
+}

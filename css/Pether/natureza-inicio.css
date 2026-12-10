@@ -1,0 +1,218 @@
+
+
+/* PALETA DE CORES */
+
+body.natureza {
+    --fundo: #f1f3eb;
+    --fundo-detalhe: #e5ebdc;
+    --cabecalho: #e7eadf;
+    --destaque: #718c69;
+    --borda: #d2ddc9;
+    --habilidade: #e7eddf;
+    --conclusao: #dce7d5;
+}
+
+/* ========================================
+   APRESENTAÇÃO
+======================================== */
+
+.natureza .apresentacao {
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            #cbdcc0 0,
+            transparent 25%
+        ),
+        linear-gradient(
+            120deg,
+            #f1f3eb,
+            #e5ebdc
+        );
+}
+
+.natureza .apresentacao h1 {
+    color: #536b4d;
+}
+
+.natureza .apresentacao p {
+    color: #66745f;
+}
+
+/* ========================================
+   TÍTULOS E TEXTOS
+======================================== */
+
+.natureza h2 {
+    color: #536b4d;
+}
+
+.natureza h3 {
+    color: #536b4d;
+}
+
+.natureza .subtitulo,
+.natureza .apresentacao h3 {
+    color: #718c69;
+}
+
+.natureza section > p {
+    color: #687562;
+}
+
+/* ========================================
+   NAVEGAÇÃO ENTRE UNIVERSOS
+======================================== */
+
+.natureza .navegacao-areas a {
+    background: #fff;
+    border-color: var(--borda);
+    color: #536b4d;
+}
+
+.natureza .navegacao-areas a:hover,
+.natureza .navegacao-areas a.ativo {
+    background: #718c69;
+    border-color: #718c69;
+    color: #fff;
+}
+
+/* ========================================
+   ÁREAS E CARDS
+======================================== */
+
+.natureza .area {
+    background: #fff;
+    border-color: var(--borda);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.natureza .area:hover {
+    border-color: #a8bea0;
+    box-shadow: 0 10px 25px #718c691c;
+    transform: translateY(-5px);
+}
+
+.natureza .area-imagem {
+    background: #e5ebdc;
+}
+
+.natureza .area h3 {
+    color: #536b4d;
+}
+
+.natureza .area p {
+    color: #75816f;
+}
+
+/* ========================================
+   PROFISSÕES E POSSIBILIDADES
+======================================== */
+
+.natureza .profissoes,
+.natureza .possibilidades {
+    background: var(--fundo-detalhe);
+}
+
+.natureza .possibilidades li {
+    color: #536b4d;
+}
+
+/* ========================================
+   HABILIDADES
+======================================== */
+
+.natureza .habilidades {
+    gap: 13px;
+}
+
+.natureza .habilidade {
+    background: var(--habilidade);
+    border-color: var(--borda);
+    color: #536b4d;
+    transition: .3s;
+}
+
+.natureza .habilidade:hover {
+    background: #dce7d5;
+    border-color: #a8bea0;
+}
+
+/* ========================================
+   CONCLUSÃO
+======================================== */
+
+.natureza .conclusao {
+    background: linear-gradient(
+        120deg,
+        #dce7d5,
+        #e7eadf
+    );
+}
+
+.natureza .conclusao h2 {
+    color: #536b4d;
+}
+
+.natureza .conclusao p {
+    color: #66745f;
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.natureza .botao {
+    background: #718c69;
+    color: #fff;
+    transition: .3s;
+}
+
+.natureza .botao:hover {
+    background: #536b4d;
+    filter: none;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.natureza .rodape {
+    background: #536b4d;
+}
+
+.natureza .rodape h2 {
+    color: #fff;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .natureza .areas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .natureza .areas {
+        grid-template-columns: 1fr;
+    }
+
+    .natureza .area-imagem {
+        height: 190px;
+    }
+
+    .natureza .navegacao-areas {
+        justify-content: center;
+    }
+
+    .natureza .habilidades {
+        justify-content: center;
+    }
+
+}
