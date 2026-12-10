@@ -1,0 +1,85 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7fc;
+    margin-top: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(#fff, #dac1ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+img{
+    height: 100px;
+    margin-left: 78%;
+}
+
+.quiz-container {
+    background: white;
+    width: 90%;
+    max-width: 750px;
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgb(8, 8, 8);
+}
+h1 {
+    text-align: center;
+    color: #6546b5;
+    margin-bottom: 40px;
+}
+
+.quiz-info {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #35216f;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opcao {
+    padding: 17px;
+    text-align: left;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.opcao:hover {
+    border-color: #6546b5;
+    background: #f1edfa;
+}
+
+.opcao.selecionada {
+    background: #6546b5;
+    color: white;
+}
+
+#proximo {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background: #6546b5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
