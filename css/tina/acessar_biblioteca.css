@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFFFFF;
+    color: #17133D;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+header {
+    background: #F3F0FC;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #D1C5F5;
+}
+
+header h2 {
+    color: #35216F;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #17133D;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #6546B5;
+}
+
+main {
+    width: 88%;
+    margin: 40px auto;
+}
+
+.titulo {
+    margin-bottom: 30px;
+}
+
+.titulo p {
+    color: #77738B;
+    margin-bottom: 10px;
+}
+
+.titulo h1 {
+    color: #35216F;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.boas-vindas {
+    background: #F3F0FC;
+    border: 1px solid #D1C5F5;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.boas-vindas h2 {
+    color: #35216F;
+    margin-bottom: 12px;
+}
+
+.boas-vindas p {
+    color: #77738B;
+    font-size: 14px;
+}
+
+.biblioteca {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.livro {
+    background: #F3F0FC;
+    border: 1px solid #D1C5F5;
+    border-radius: 14px;
+    padding: 25px;
+    width: calc(50% - 10px);
+}
+
+.icone-livro {
+    background: #DCD2FA;
+    color: #6546B5;
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.livro h2 {
+    color: #35216F;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.livro p {
+    color: #77738B;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.livro a {
+    display: inline-block;
+    background: #6546B5;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.livro a:hover {
+    background: #35216F;
+}
+
+footer {
+    background: #F3F0FC;
+    border-top: 1px solid #D1C5F5;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    color: #77738B;
+}

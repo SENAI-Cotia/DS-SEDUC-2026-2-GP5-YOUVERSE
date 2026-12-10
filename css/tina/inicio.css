@@ -1,128 +1,153 @@
-body {
+* {
     margin: 0;
-    font-family: Arial;
-    background-color: #faf7ff;
-    color: #40345a;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5fc;
+    color: #30243d;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+
 header {
-    background-color: #e8dcf8;
-    padding: 15px;
+    background-color: #e8dafa;
+    padding: 25px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h2 {
+    color: #68449a;
 }
 
 nav {
-    text-align: center;
+    display: flex;
+    gap: 22px;
 }
 
 nav a {
-    color: #40345a;
     text-decoration: none;
-    padding: 12px;
-    margin: 5px;
-    display: inline-block;
+    color: #392b4b;
     font-size: 14px;
 }
 
-nav a:hover {
-    background-color: #d9c5ef;
-    border-radius: 8px;
-}
+/* CONTEÚDO */
 
-.principal {
+main {
     width: 85%;
-    margin: auto;
-    padding: 25px;
+    margin: 40px auto;
 }
 
-.boasvindas {
-    background-color: #e8dcf8;
-    padding: 35px;
-    margin-top: 15px;
-    border-radius: 12px;
+.boas-vindas {
+    margin-bottom: 25px;
 }
 
-.boasvindas h1 {
-    color: #604982;
-    font-size: 25px;
+.boas-vindas h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
 }
 
-.boasvindas p {
-    font-size: 15px;
-    line-height: 1.5;
+.boas-vindas h3 {
+    margin-bottom: 8px;
 }
 
-.boasvindas a {
-    color: #604982;
-    font-weight: bold;
+
+.mensagem {
+    background-color: #ddc5f5;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.mensagem h2 {
+    font-size: 45px;
+}
+
+.mensagem p {
+    margin: 12px 0 20px;
+}
+
+.mensagem a {
     text-decoration: none;
+    background-color: #8051b5;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
 }
 
-.sobre {
-    padding: 20px 5px;
-    margin-top: 20px;
-}
 
-.sobre h2 {
-    color: #604982;
-}
-
-.sobre p {
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-.titulo {
-    color: #604982;
-    margin-top: 25px;
-}
-
-.cards {
-    text-align: center;
+.cartoes {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
 }
 
 .card {
-    background-color: #d9c5ef;
-    width: 25%;
-    height: 120px;
-    padding: 18px;
-    margin: 8px;
-    display: inline-block;
-    vertical-align: top;
-    text-align: left;
-    border-radius: 12px;
+    background-color: #c9a5f0;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    flex: 1;
+}
+
+.card h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
 }
 
 .card h3 {
-    color: #604982;
     font-size: 17px;
+    margin-bottom: 12px;
 }
 
 .card p {
     font-size: 14px;
-    line-height: 1.5;
+    margin-bottom: 20px;
 }
 
-.mensagem {
-    background-color: #e8dcf8;
+.card a {
+    text-decoration: none;
+    background-color: #8051b5;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.jornada {
+    background-color: #e8dafa;
     padding: 25px;
-    margin-top: 30px;
-    border-radius: 12px;
-    text-align: center;
+    border-radius: 15px;
 }
 
-.mensagem h2 {
-    color: #604982;
-    font-size: 20px;
+.jornada h2 {
+    margin-bottom: 10px;
 }
 
-.mensagem p {
-    font-size: 14px;
+.jornada h3 {
+    margin-bottom: 10px;
 }
 
 footer {
-    background-color: #e8dcf8;
+    background-color: #d7c1ed;
     text-align: center;
-    padding: 15px;
-    margin-top: 30px;
-    font-size: 13px;
+    padding: 22px;
+    margin-top: 50px;
 }

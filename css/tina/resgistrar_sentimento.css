@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F0FC;
+    color: #17133D;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+header {
+    background-color: #6546B5;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 750px;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(53, 33, 111, 0.10);
+}
+
+h1 {
+    color: #35216F;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    color: #77738B;
+    margin-bottom: 30px;
+}
+
+h3 {
+    color: #35216F;
+    margin: 25px 0 20px;
+}
+
+.sentimentos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sentimentos label {
+    background-color: #F3F0FC;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.sentimentos label:hover {
+    background-color: #DCD2FA;
+}
+
+textarea {
+    width: 100%;
+    height: 130px;
+    padding: 15px;
+    border: 1px solid #D1C5F5;
+    border-radius: 12px;
+    resize: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+
+button {
+    background-color: #6546B5;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #35216F;
+}
+
+.voltar {
+    display: block;
+    margin-top: 20px;
+    color: #6546B5;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #35216F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+}

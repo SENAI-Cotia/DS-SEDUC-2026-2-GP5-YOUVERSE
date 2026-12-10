@@ -10,6 +10,17 @@ body {
     color: #17133D;
 }
 
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
 header {
     background-color: #FFFFFF;
     padding: 25px 8%;
@@ -17,29 +28,27 @@ header {
     align-items: center;
     justify-content: space-between;
     border-bottom: 1px solid #D1C5F5;
-    position: relative;
 }
 
-header h1 {
-    color: #35216F;
-    font-size: 28px;
-}
+
 
 nav {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
 nav a {
     color: #17133D;
     text-decoration: none;
-    margin: 0 15px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
     color: #6546B5;
 }
+
 
 .inicio {
     margin-left: 5%;
