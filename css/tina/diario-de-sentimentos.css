@@ -58,10 +58,13 @@ main {
     display: flex;
     justify-content: center;
     padding: 50px 20px;
-}
+    
+
+    }
 
 .container {
     background-color: white;
+    border: #dcd2fa solid 2px;
     width: 100%;
     max-width: 750px;
     padding: 40px;

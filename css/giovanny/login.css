@@ -69,7 +69,10 @@ select{
     gap: 5px;
     margin-bottom : 40px;
     font-size: 15px;
+    cursor: pointer;
 }
+
+
 .form-link a{
     text-decoration: none;
 }
