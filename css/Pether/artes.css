@@ -116,20 +116,7 @@ body.artes {
     line-height: 1.8;
 }
 
-/* IMAGEM DA APRESENTAÇÃO */
 
-.imagem-apresentacao {
-    width: 45%;
-    height: 300px;
-}
-
-.imagem-apresentacao img {
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-    border-radius: 25px;
-}
 
 /* ========================================
    ÁREAS DE EXPLORAÇÃO

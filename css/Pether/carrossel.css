@@ -1,268 +1,433 @@
 
+/* =========================================
+   YOUVERSE — DESCOBRIR / PERSONALIDADES
+========================================= */
+
 /* CONFIGURAÇÕES GERAIS */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 body {
-    background: #FAF8FC;
-    color: #302747;
-    font-family: 'Segoe UI', sans-serif;
+    --fundo: #faf8fc;
+    --lilas-claro: #f0e9fa;
+    --lilas-medio: #e1d5fa;
+    --lilas-destaque: #6743a5;
+    --roxo-escuro: #392071;
+    --texto: #302747;
+    --texto-suave: #625873;
+    --borda: #ded2ee;
+
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
+/* =========================================
+   CABEÇALHO
+========================================= */
 
-header {
-    background-color: #FFFFFF;
 
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-
-    padding: 10px 25px;
-
-    box-shadow: 0 2px 10px #0000000D;
-}
-
-header > img {
-    width: 220px;
-    grid-column: 1;
-}
-
-nav {
-    grid-column: 2;
-
+body header {
+    min-height: 75px;
+    padding: 12px 5%;
+    background: #fff;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    box-shadow: 0 2px 10px #3920710d;
+}
 
+body header > img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+body nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 5px;
 }
 
-nav a {
+body nav a {
+    padding: 10px 12px;
+    border-radius: 20px;
+    color: #51418a;
     text-decoration: none;
-    color: #51418A;
-
-    padding: 12px;
-    border-radius: 12px;
-
-    font-size: 14px;
-
-    transition: 0.2s;
+    font-size: 12px;
+    font-weight: 500;
+    transition: .3s;
 }
 
-nav a:hover {
-    background-color: #E8D9FC;
-    transform: translateY(-2px);
-}
-footer {
-    min-height: 60px;
-
-    margin-top: auto;
-
-    border-top: 2px solid #D1B8F0;
-
-    text-align: center;
-
-    padding: 20px;
-
-    color: #625873;
-    font-size: 13px;
+body nav a:hover {
+    background: #eee7f7;
+    color: var(--roxo-escuro);
 }
 
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
 
-
-/* CONTEÚDO PRINCIPAL */
-main {
+body main {
     width: 100%;
-    padding: 30px 4%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 35px 7%;
 }
 
 /* TÍTULO INICIAL */
-aside {
+
+body aside {
     margin-bottom: 25px;
 }
 
-aside h1 {
-    font-size: 25px;
+body aside h1 {
+    color: var(--roxo-escuro);
+    font-size: clamp(22px, 3vw, 28px);
     font-weight: 600;
 }
 
-/* PERSONALIDADES */
-.personalidades {
-    background-color: #e1d5fa;
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 30px;
+/* =========================================
+   APRESENTAÇÃO
+========================================= */
+
+body .personalidadaes {
+    padding: 27px 30px;
+    margin-bottom: 28px;
+    border: 1px solid #e5d9f4;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #f0e9fa,
+        #e1d5fa
+    );
 }
 
-.personalidades h1 {
-    font-size: 22px;
-    margin-bottom: 10px;
-}
-
-.personalidades h4 {
-    font-size: 13px;
-    font-weight: normal;
-    margin-bottom: 20px;
-}
-
-.personalidades p {
-    font-size: 13px;
-    color: #57427c;
-}
-
-/* TESTE DE PERSONALIDADE */
-.teste-personalidade {
-    background-color: #e8dcff;
-    border-radius: 20px;
-    padding: 35px;
-    margin-bottom: 35px;
-}
-
-.teste-personalidade h4 {
-    font-size: 13px;
-    margin-bottom: 20px;
-    color: #4b287e;
-}
-
-.teste-personalidade h1 {
-    font-size: 27px;
-    max-width: 550px;
-    margin-bottom: 12px;
-}
-
-.teste-personalidade p {
-    font-size: 13px;
-    line-height: 1.6;
-    margin-bottom: 20px;
-}
-
-.teste-personalidade img {
-    display: block;
-    width: 100%;
-    max-width: 750px;
-    height: 450px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin: 20px auto;
-}
-
-.teste-personalidade small p {
-    font-size: 11px;
-    margin-bottom: 15px;
-}
-
-.teste-personalidade button {
-    width: 100%;
-    padding: 15px;
-    background-color: #392071;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.teste-personalidade button:hover {
-    background-color: #6743a5;
-    transform: translateY(-2px);
-}
-
-/* COMO FUNCIONA */
-.como-funciona {
-    background-color: #f5f0ff;
-    padding: 25px;
-    margin-bottom: 30px;
-}
-
-.como-funciona h1 {
-    font-size: 25px;
-    margin-bottom: 25px;
-}
-
-.como-funciona dl {
-    max-width: 600px;
-}
-
-.como-funciona dt {
-    font-size: 19px;
-    font-weight: bold;
-    margin-top: 20px;
+body .personalidadaes h1 {
+    color: var(--roxo-escuro);
+    font-size: clamp(20px, 2.5vw, 25px);
+    font-weight: 600;
     margin-bottom: 8px;
 }
 
-.como-funciona dd {
-    font-size: 14px;
-    color: #625875;
-    line-height: 1.5;
+body .personalidadaes h4 {
+    color: #625873;
+    font-size: 13px;
+    font-weight: normal;
+    margin-bottom: 18px;
 }
 
-/* ENCONTRANDO O GRUPO */
-.encontrando-grupo {
-    background-color: white;
-    padding: 35px 20px;
-    border-top: 1px solid #d6c8eb;
-    text-align: center;
+body .personalidadaes p {
+    color: #57427c;
+    font-size: 13px;
 }
 
-.encontrando-grupo h1 {
-    font-size: 25px;
+/* =========================================
+   TESTE DE PERSONALIDADE
+========================================= */
+
+body .teste-personalidade {
+    padding: 32px;
+    margin-bottom: 30px;
+    border: 1px solid #e5d9f4;
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        #f0e9fa,
+        #e8dcff
+    );
+}
+
+body .teste-personalidade h4 {
+    color: #6743a5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 17px;
+}
+
+body .teste-personalidade h1 {
+    max-width: 650px;
+    color: var(--roxo-escuro);
+    font-size: clamp(23px, 3vw, 30px);
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+body .teste-personalidade p {
+    max-width: 700px;
+    color: var(--texto-suave);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* IMAGEM DO TESTE */
+
+body .teste-personalidade img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: 380px;
+    margin: 22px auto;
+    border-radius: 12px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* TEMPO DO TESTE */
+
+body .teste-personalidade small {
+    display: block;
+}
+
+body .teste-personalidade small p {
+    font-size: 11px;
+    color: #786b8c;
     margin-bottom: 15px;
 }
 
-.encontrando-grupo h4 {
-    font-size: 13px;
+/* BOTÃO */
+
+body .teste-personalidade a {
+    display: block;
+    text-decoration: none;
+}
+
+body .teste-personalidade button {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #392071;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+body .teste-personalidade button:hover {
+    background: #6743a5;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   COMO FUNCIONA
+========================================= */
+
+body .como-funciona {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    column-gap: 35px;
+    padding: 35px 25px;
+    margin-bottom: 25px;
+    background: #fff;
+}
+
+body .como-funciona h1 {
+    grid-column: 1 / -1;
+    color: var(--roxo-escuro);
+    font-size: 25px;
     margin-bottom: 20px;
 }
 
-/* RODAPÉ */
-footer {
-    background-color: white;
-    border-top: 1px solid #d6c8eb;
-    padding: 20px;
+/* IMAGEM À DIREITA */
+
+body .como-funciona img {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    max-width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TEXTO À ESQUERDA */
+
+body .como-funciona dl {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 650px;
+    border-left: 1px solid #cbb8e6;
+    padding-left: 20px;
+}
+
+body .como-funciona dt {
+    color: #4b287e;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+body .como-funciona dt:first-child {
+    margin-top: 0;
+}
+
+body .como-funciona dd {
+    color: #625875;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* LINHA DIVISÓRIA */
+
+body .como-funciona hr {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 25px;
+    border: none;
+    border-top: 1px solid #e5d9f4;
+}
+
+/* =========================================
+   ENCONTRANDO O GRUPO
+========================================= */
+
+body .encontrando-grupo {
+    padding: 35px 15px;
+    border-top: 1px solid #e1d5ed;
+    background: #fff;
+    text-align: left;
+}
+
+body .encontrando-grupo h1 {
+    color: var(--roxo-escuro);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+body .encontrando-grupo h4 {
+    color: var(--texto-suave);
+    font-size: 13px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+body .encontrando-grupo h4:last-child {
+    color: #6743a5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .5px;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+body footer {
+    min-height: 55px;
+    margin-top: 0;
+    padding: 18px;
+    border-top: 1px solid #ded2ee;
+    background: #fff;
     text-align: center;
 }
 
-footer h2 {
-    font-size: 13px;
-    font-weight: normal;
-    color: #4b287e;
+body footer p {
+    color: #625873;
+    font-size: 12px;
 }
 
-/* RESPONSIVIDADE */
-@media (max-width: 600px) {
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
 
-    header {
-        padding: 0 15px;
+@media (max-width: 1000px) {
+
+    body header {
+        flex-direction: column;
+        gap: 10px;
     }
 
-    nav {
-        gap: 12px;
+    body nav {
+        gap: 2px;
     }
 
-    nav a {
+    body nav a {
         font-size: 11px;
     }
 
-    main {
-        padding: 20px 12px;
+}
+
+@media (max-width: 650px) {
+
+    body main {
+        padding: 25px 5%;
     }
 
-    .teste-personalidade {
-        padding: 20px;
+    body .personalidadaes {
+        padding: 22px;
     }
 
-    .teste-personalidade h1 {
-        font-size: 22px;
+    body .teste-personalidade {
+        padding: 22px;
     }
 
-    .teste-personalidade img {
-        height: 280px;
+    body .teste-personalidade h1 {
+        font-size: 23px;
     }
 
-    .personalidades h1 {
-        font-size: 18px;
+    body .teste-personalidade img {
+        height: 270px;
     }
+
+    body .como-funciona {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+        row-gap: 20px;
+    }
+
+    body .como-funciona h1 {
+        grid-column: 1;
+    }
+
+    body .como-funciona dl {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    body .como-funciona img {
+        grid-column: 1;
+        grid-row: 3;
+        max-width: 100%;
+        height: 190px;
+    }
+
+    body .como-funciona hr {
+        grid-column: 1;
+    }
+
+    body .encontrando-grupo {
+        padding: 28px 10px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    body header > img {
+        width: 125px;
+    }
+
+    body nav a {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    body aside h1 {
+        font-size: 21px;
+    }
+
+    body .teste-personalidade img {
+        height: 230px;
+    }
+
 }

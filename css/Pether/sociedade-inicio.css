@@ -1,1 +1,218 @@
-body.sociedade{--fundo:#faf4ee;--fundo-detalhe:#f3e1d3;--cabecalho:#faf4ee;--destaque:#c58c72;--borda:#e8d1c1;--habilidade:#f0e1d5;--conclusao:#e9c6ad}.sociedade .apresentacao{background:radial-gradient(circle at 85% 25%,#e9c6ad 0,transparent 25%),linear-gradient(120deg,#f3e1d3,#e9c6ad)}.sociedade .area:hover{border-color:#c58c72;box-shadow:0 10px 25px #c58c7244}.sociedade .habilidade{color:#493b35}.sociedade .botao{background:#93604b}.sociedade .botao:hover{background:#704632}.sociedade .rodape{background:#93604b}.sociedade .rodape h2{color:#fff}
+
+
+/* PALETA DE CORES */
+
+body.sociedade {
+    --fundo: #faf4ee;
+    --fundo-detalhe: #f3e1d3;
+    --cabecalho: #faf4ee;
+    --destaque: #c58c72;
+    --borda: #e8d1c1;
+    --habilidade: #f0e1d5;
+    --conclusao: #e9c6ad;
+}
+
+/* ========================================
+   APRESENTAÇÃO
+======================================== */
+
+.sociedade .apresentacao {
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            #e9c6ad 0,
+            transparent 25%
+        ),
+        linear-gradient(
+            120deg,
+            #f3e1d3,
+            #e9c6ad
+        );
+}
+
+.sociedade .apresentacao h1 {
+    color: #704e3e;
+}
+
+.sociedade .apresentacao p {
+    color: #796457;
+}
+
+/* ========================================
+   TÍTULOS E TEXTOS
+======================================== */
+
+.sociedade h2 {
+    color: #704e3e;
+}
+
+.sociedade h3 {
+    color: #704e3e;
+}
+
+.sociedade .subtitulo,
+.sociedade .apresentacao h3 {
+    color: #c58c72;
+}
+
+.sociedade section > p {
+    color: #796b61;
+}
+
+/* ========================================
+   NAVEGAÇÃO ENTRE UNIVERSOS
+======================================== */
+
+.sociedade .navegacao-areas a {
+    background: #fff;
+    border-color: var(--borda);
+    color: #704e3e;
+}
+
+.sociedade .navegacao-areas a:hover,
+.sociedade .navegacao-areas a.ativo {
+    background: #c58c72;
+    border-color: #c58c72;
+    color: #fff;
+}
+
+/* ========================================
+   ÁREAS E CARDS
+======================================== */
+
+.sociedade .area {
+    background: #fff;
+    border-color: var(--borda);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.sociedade .area:hover {
+    border-color: #c58c72;
+    box-shadow: 0 10px 25px #c58c7244;
+    transform: translateY(-5px);
+}
+
+.sociedade .area-imagem {
+    background: #f3e1d3;
+}
+
+.sociedade .area h3 {
+    color: #704e3e;
+}
+
+.sociedade .area p {
+    color: #796b61;
+}
+
+/* ========================================
+   PROFISSÕES E POSSIBILIDADES
+======================================== */
+
+.sociedade .profissoes,
+.sociedade .possibilidades {
+    background: var(--fundo-detalhe);
+}
+
+.sociedade .possibilidades li {
+    color: #704e3e;
+}
+
+/* ========================================
+   HABILIDADES
+======================================== */
+
+.sociedade .habilidades {
+    gap: 13px;
+}
+
+.sociedade .habilidade {
+    background: var(--habilidade);
+    border-color: var(--borda);
+    color: #493b35;
+    transition: .3s;
+}
+
+.sociedade .habilidade:hover {
+    background: #e9c6ad;
+    border-color: #c58c72;
+}
+
+/* ========================================
+   CONCLUSÃO
+======================================== */
+
+.sociedade .conclusao {
+    background: linear-gradient(
+        120deg,
+        #e9c6ad,
+        #f3e1d3
+    );
+}
+
+.sociedade .conclusao h2 {
+    color: #704e3e;
+}
+
+.sociedade .conclusao p {
+    color: #796457;
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.sociedade .botao {
+    background: #93604b;
+    color: #fff;
+    transition: .3s;
+}
+
+.sociedade .botao:hover {
+    background: #704632;
+    filter: none;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.sociedade .rodape {
+    background: #93604b;
+}
+
+.sociedade .rodape h2 {
+    color: #fff;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .sociedade .areas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .sociedade .areas {
+        grid-template-columns: 1fr;
+    }
+
+    .sociedade .area-imagem {
+        height: 190px;
+    }
+
+    .sociedade .navegacao-areas {
+        justify-content: center;
+    }
+
+    .sociedade .habilidades {
+        justify-content: center;
+    }
+
+}
