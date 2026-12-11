@@ -89,7 +89,6 @@ body.natureza {
 .natureza .area:hover {
     border-color: #a8bea0;
     box-shadow: 0 10px 25px #718c691c;
-    transform: translateY(-5px);
 }
 
 .natureza .area-imagem {

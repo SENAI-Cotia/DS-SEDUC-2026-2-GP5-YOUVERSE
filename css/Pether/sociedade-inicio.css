@@ -89,7 +89,7 @@ body.sociedade {
 .sociedade .area:hover {
     border-color: #c58c72;
     box-shadow: 0 10px 25px #c58c7244;
-    transform: translateY(-5px);
+    
 }
 
 .sociedade .area-imagem {
@@ -170,7 +170,6 @@ body.sociedade {
 .sociedade .botao:hover {
     background: #704632;
     filter: none;
-    transform: translateY(-2px);
 }
 
 /* ========================================

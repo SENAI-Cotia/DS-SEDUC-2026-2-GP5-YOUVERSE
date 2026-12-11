@@ -266,7 +266,6 @@ section > p {
 .card:hover {
     border-color: var(--destaque, #936BB5);
     box-shadow: 0 10px 25px #392B4B18;
-    transform: translateY(-5px);
 }
 
 

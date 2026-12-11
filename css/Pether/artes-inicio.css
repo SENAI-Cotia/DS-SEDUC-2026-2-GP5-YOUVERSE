@@ -81,7 +81,7 @@ body.artes {
 .artes .area:hover {
     border-color: #c5a5dd;
     box-shadow: 0 10px 25px #936bb522;
-    transform: translateY(-5px);
+
 }
 
 .artes .area-imagem {
