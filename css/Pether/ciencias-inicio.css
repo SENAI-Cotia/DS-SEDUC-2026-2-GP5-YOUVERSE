@@ -5,11 +5,11 @@
 body.index {
     --fundo: #f5effb;
     --fundo-detalhe: #eae0f5;
-    --cabecalho: #e8dcf3;
-    --destaque: #936bb5;
-    --borda: #dfcdee;
-    --habilidade: #eee4f6;
-    --conclusao: #e5d4f1;
+    --cabecalho: #dcdcf3;
+    --destaque: #6b79b5;
+    --borda: #cdd2ee;
+    --habilidade: #e4ecf6;
+    --conclusao: #d4d7f1;
 }
 
 /* APRESENTAÇÃO */
@@ -18,7 +18,7 @@ body.index {
     background:
         radial-gradient(
             circle at 85% 25%,
-            #d9c1ec 0,
+            #c2c1ec 0,
             transparent 25%
         ),
         linear-gradient(
