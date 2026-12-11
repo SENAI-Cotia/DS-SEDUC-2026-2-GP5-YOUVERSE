@@ -1,7 +1,7 @@
     body{
     font-family: Arial, Helvetica, sans-serif;
     background-color: white;
-    background-image: url(/Images/fundo_login.png);
+    background-image: url(../../Images/png-jpg/fundo_login.png);
     background-position: fixed;
     background-repeat: none;
     background-size: cover;
