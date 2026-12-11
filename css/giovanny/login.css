@@ -98,3 +98,6 @@ select{
 .button:hover {
     background-color: #6546b5;
 }
+.senha{
+    text-decoration: none;
+}
